@@ -1,7 +1,7 @@
 **This site is on private land and is not open to the public**  
 
 (PHOTO GOES HERE)  
-_Location_: [30°10'58.469"N, 84°19'45.844"W ](https://www.google.com/maps/place/30%C2%B010'58.5%22N+84%C2%B019'45.8%22W/@30.1832133,-84.3290838,719m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)
+_Location_: [30°10'58.469"N, 84°19'45.844"W ](https://www.google.com/maps/place/30%C2%B010'58.5%22N+84%C2%B019'45.8%22W/@30.1832133,-84.3290838,719m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)  
 _Surface Network_: Active  
 _Deep Network_: Active  
 
