@@ -1,0 +1,1 @@
+The Deep Sensor Network consists of the following locations, all located 190'+ below land surface in the karst conduits that connect to Wakulla Springs.
