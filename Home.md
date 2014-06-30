@@ -5,9 +5,10 @@ This GitHub repository and Wiki are designed to facilitate open research using t
 The raw data tables contain measurements taken at 15 minute to 1 hour intervals at over 20 locations both above and below land surface. The database also contains data from other government sources that have sensors or collect data, such as the United States Geological Survey (USGS) water monitoring sensors, Northwest Florida Water Management District (NWFWMD) monitor wells, and the National Atmospheric and Oceanic Administration Climate Data Office (NOAA CDO)
 
 
-**Hydrologeologic Sensor Data:**
-[Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)
-[Deep Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)
+**Hydrologeologic Sensor Data:**  
+[Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
+[Deep Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)  
+
 
 
 
