@@ -1,7 +1,6 @@
-
 [![](http://i.imgur.com/KN2MqCN.jpg)](http://i.imgur.com/KN2MqCN.jpg)
 
-_Location_: 30°18'33.574"N , 84°21'36.387"W  
+_Location_: [30°18'33.574"N , 84°21'36.387"W](https://www.google.com/maps/place/30%C2%B018'33.6%22N+84%C2%B021'36.4%22W/@30.309141,-84.3599856,839m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)  
 _Surface Network_: Active  
 _Deep Network_: None
 
