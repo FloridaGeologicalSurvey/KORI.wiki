@@ -5,7 +5,7 @@ This GitHub repository and Wiki are maintained by the [Florida Geological Survey
 Researchers interested in using this data for publication should see [How To Cite This Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project) for more information. 
 
 **General Information**
-* [About the Florida Geological Survey](http://www.dep.state.fl.us/geology/aboutthefgs/mission.htm)  
+* [About the Florida Geological Survey](http://www.dep.state.fl.us/geology/aboutthefgs/index.htm)  
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
 * [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek) 
 
