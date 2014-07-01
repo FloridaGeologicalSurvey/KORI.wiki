@@ -1,3 +1,6 @@
+![FGS Meter in B tunnel](http://i.imgur.com/vcoMTga.jpg)
+
+
 The Deep Sensor Network consists of 9 Falmouth 2D-ACM flow meters. These meters all located 190'+ below land surface in the karst conduits that connect to Wakulla Springs.
 
 Geographically, the deep sensors are divided into two groups: the northern group and the southern group. The northern group sensors are located the major karst conduits that feed into the main vent of Wakulla springs: A, B, C, D, and K conduits.
