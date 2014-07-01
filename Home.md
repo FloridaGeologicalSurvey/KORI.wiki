@@ -1,9 +1,13 @@
 Welcome to the Florida Geological Survey Karst Open Research Initiative (KORI)
 
-This GitHub repository and Wiki are maintained by the [Florida Geological Survey](http://www.dep.state.fl.us/geology/) to facilitate research using the [Woodville Karst Plain Hydrologic Research Database](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database). They provide the metadata, documentation, instructions, and python code base for working with over 8 years of historic FGS data in an easy to use and accessible format. Spatial layers can be found in the [KORI geojson repository.](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
+This GitHub repository and Wiki are maintained by the [Florida Geological Survey](http://www.dep.state.fl.us/geology/) to facilitate research using the [Woodville Karst Plain Hydrologic Research Database](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database). They provide the metadata, documentation, instructions, and python code base for working with over 8 years of historic hydrologic FGS data in an easy to use and accessible format. Spatial layers can be found in the [KORI geojson repository.](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
 
 Researchers interested in using this data for publication should see "[How To Cite This Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project)" for more information. 
 
+**General Information**
+* [About the Florida Geological Survey](http://www.dep.state.fl.us/geology/aboutthefgs/mission.htm)  
+* [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
+* [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek) 
 
 **FGS Hydrologic Sensor Network**  
 * [Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
