@@ -1,6 +1,10 @@
 Welcome to the Florida Geological Survey Karst Open Research Initiative (KORI)
 
-This GitHub repository and Wiki are designed to facilitate research using the Florida Geological Survey's Woodville Karst Plain Hydrologic Research Database. This GitHub repository provides the metadata, documentation, instructions, and python code base for working with over 8 years of historic FGS data that is compiled into a unified PostgreSQL database format, in order to facilitate research among the hydrogeologic research community. 
+This GitHub repository and Wiki are designed to facilitate research using the Florida Geological Survey's Woodville Karst Plain Hydrologic Research Database. They provide the metadata, documentation, instructions, and python code base for working with over 8 years of historic FGS data in an easy to use and accessible format for researchers and the citizens of Florida. 
+
+Researchers interested in using this data should see "How to Cite This Project" page for more information. 
+
+More information can be found below 
 
 **FGS Hydrologic Sensor Network:**  
 [Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
