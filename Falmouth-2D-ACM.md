@@ -1,6 +1,6 @@
 The Falmouth 2 dimensional acoustic flow meters (2D-ACM) utilized by the FGS in the deep sensor network are manufactured by [Falmouth Scientific, Inc.](http://www.falmouth.com/) of Cataumet, Massachusetts. They were installed in the conduit network by the volunteers of the [Woodville Karst Plain Project (WKPP). ](https://www.globalunderwaterexplorers.org/Projects/WKPP).
 
-These meters use high-precision acoustic sensors to measure phase shift transit time in order to measure the flow velocity and direction. The 2D-ACM meters used by the FGS are outfitted with FSI's optional CTD package, giving them the capability to measure water conductivity, temperature, and pressure. They also record approximately 25 component vectors used to calculate the flow direction, velocity, and sensor tilt.
+These meters use high-precision acoustic sensors to measure phase shift transit time in order to determine flow velocity and direction. The 2D-ACM meters used by the FGS are outfitted with FSI's optional CTD package, giving them the capability to measure water conductivity, temperature, and pressure. They also record approximately 25 component vectors used to calculate the flow direction, velocity, and sensor tilt.
 
 The 2D-ACM are located in extremely remote and inaccessible locations that require the technical expertise of the WKPP divers in order to install and maintain. Access to these locations is controlled by the prevailing water conditions in the conduits and the availability of divers, and during some periods meters have gone as long as 3 years between service. 
 
