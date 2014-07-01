@@ -1,5 +1,5 @@
 ![Wakulla Spring](http://i.imgur.com/nhnPKQX.jpg)
-Source: T. Scott in [Florida Geological Survey Bulletin 66](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
+Source: T. Scott in [Florida Geological Survey Bulletin 66 (Scott et al 2003)](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
 
 Location: [30°14'06.64" N, 84°18'09.21" W](https://www.google.com/maps/place/30%C2%B014'06.6%22N+84%C2%B018'09.2%22W/@30.2351776,-84.3025583,2218m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)
 
