@@ -4,11 +4,10 @@ This GitHub repository and Wiki are designed to facilitate research using the Fl
 
 Researchers interested in using this data for publication should see "[How To Cite This Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project)" for more information. 
 
-More information can be found below 
 
-**FGS Hydrologic Sensor Network:**  
-[Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
-[Deep Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)  
+**FGS Hydrologic Sensor Network**  
+* [Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
+* [Deep Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)  
 
 
 
