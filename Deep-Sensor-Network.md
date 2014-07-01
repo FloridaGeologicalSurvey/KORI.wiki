@@ -1,4 +1,4 @@
-The Deep Sensor Network consists of 9 [Falmouth 2D-ACM sensors](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Falmouth-2D-ACM). These sensors are located 190'+ below land surface, in the [karst conduits](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/conduit_network.geojson) that connect to Wakulla Springs.
+The Deep Sensor Network consists of 9 [Falmouth 2D-ACM sensors](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Falmouth-2D-ACM) installed with the volunteer assistance of the [Woodville Karst Plain Project divers](https://www.globalunderwaterexplorers.org/Projects/WKPP). These sensors are located 190'+ below land surface in the [karst conduits](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/conduit_network.geojson) that connect to Wakulla Springs.
 
 Geographically, the deep sensors are divided into two groups: the northern group and the southern group. The northern group sensors are located the major karst conduits that feed into the main vent of Wakulla springs: A, B, C, D, and K conduits.
 
