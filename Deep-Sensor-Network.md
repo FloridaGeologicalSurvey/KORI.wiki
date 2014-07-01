@@ -14,5 +14,5 @@ The southern group consists of three sensors: one at Revell sink, a karst window
 
 **Southern Group**
 * Revell Sink
-* Spring Creek 1
-* Spring Creek 10
+* Spring Creek 1 ([Spring Creek Complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek)
+* Spring Creek 10 ([Spring Creek Complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek)
