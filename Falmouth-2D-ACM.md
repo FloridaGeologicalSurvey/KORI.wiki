@@ -4,7 +4,7 @@ These meters use high-precision acoustic sensors to measure phase shift transit 
 
 The 2D-ACM are located in extremely remote and inaccessible locations that require the technical expertise of the WKPP divers in order to install and maintain. Access to these locations is controlled by the prevailing water conditions in the conduits and the availability of divers, and during some periods meters have gone as long as 3 years between service. 
 
-FSI has called the difficulty of access and length of deployment of the deep network sensors "unprecedented" (Kincaid 2008, 57), and considers any deployment longer than a year as a "long deployment" after which the factory calibration of the sensor is not guaranteed. FGS staff is currently working to provide calibration and deployment information in the WKP hydrologic research database. 
+FSI has called the difficulty of access and length of deployment of the deep network sensors "unprecedented" (Kincaid 2008, 57), and considers any deployment longer than a year as a "long deployment" after which the factory calibration of the sensor is not guaranteed. FGS staff is currently working to provide calibration and deployment information in the [WKP-HRDB](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database)
 
 More details can be found in the [Falmouth 2D-ACM User Manual](http://www.falmouth.com/Manuals/2DACM/2DACM%20manual%20(lo%20res).pdf), including a list of all the parameters recorded by the sensor (p6-6)
 
