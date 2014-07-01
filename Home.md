@@ -1,4 +1,4 @@
-Welcome to the Florida Geological Survey Karst Open Research Initiative (KORI)
+Welcome to the Florida Geological Survey's Karst Open Research Initiative (KORI)
 
 This GitHub repository and Wiki are maintained by the [Florida Geological Survey](http://www.dep.state.fl.us/geology/) to facilitate research using the [Woodville Karst Plain Hydrologic Research Database](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database). They provide the metadata, documentation, instructions, and python code base for working with over 8 years of historic hydrologic FGS data in an easy to use and accessible format. Spatial layers can be found in the [KORI geojson repository.](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
 
