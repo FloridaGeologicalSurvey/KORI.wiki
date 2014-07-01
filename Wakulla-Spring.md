@@ -21,3 +21,6 @@ From [Florida Geological Survey Bulletin 66 (Scott et. al 2003)](http://www.dep.
 > Uplands along the western shore of the spring are developed into a state park lodge and
 > facilities. Also, there are hardwoods and large loblolly pines scattered about. A major underwater
 > cave system has been mapped at Wakulla Springs.
+
+External Links:  
+[Edward Ball Wakulla Springs State Park](http://www.floridastateparks.org/wakullasprings/)
