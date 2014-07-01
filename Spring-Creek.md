@@ -1,3 +1,7 @@
+### **This site is located on private land and is not open to the public**
+![Spring Creek Spring Group](http://i.imgur.com/ca8VHxF.jpg)
+Photo by J. Stevenson, from the [Florida Geological Survey Bulletin 66 (Scott et al 2004, p315)](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
+
 From [Florida Geological Survey Special Publication No. 47 (Lane 2001, p1)]
 (http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf):
 > The Spring Creek Springs Group is comprised of at least 13 submarine springs situated in the mouth of
