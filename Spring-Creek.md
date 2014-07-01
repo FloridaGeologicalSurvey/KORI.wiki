@@ -1,4 +1,4 @@
-### **This site is located on private land and is not open to the public**
+**This site is located on private land and is not open to the public**
 ![Spring Creek Spring Group](http://i.imgur.com/ca8VHxF.jpg)
 Photo by J. Stevenson, from the [Florida Geological Survey Bulletin 66 (Scott et al 2004, p315)](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
 
