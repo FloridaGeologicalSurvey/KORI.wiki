@@ -8,6 +8,7 @@ Researchers interested in using this data for publication should see [How To Cit
 * [About the Florida Geological Survey](http://www.dep.state.fl.us/geology/aboutthefgs/index.htm)  
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
 * [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek) 
+* [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)  
 * [Bibliography of Selected Publications](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
 
 
