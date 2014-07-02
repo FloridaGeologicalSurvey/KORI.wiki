@@ -22,5 +22,9 @@ From [Florida Geological Survey Bulletin 66 (Scott et. al 2003)](http://www.dep.
 > facilities. Also, there are hardwoods and large loblolly pines scattered about. A major underwater
 > cave system has been mapped at Wakulla Springs.
 
+[KORI JSON layer](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/conduit_network.geojson) showing the location of the major conduits feeding into the main vent at Wakulla Spring.
+
 External Links:  
 [Edward Ball Wakulla Springs State Park](http://www.floridastateparks.org/wakullasprings/)
+[Video of WKPP divers exploring the karst conduits](http://youtu.be/JxVLVmq2SrM) near Wakulla Spring.
+
