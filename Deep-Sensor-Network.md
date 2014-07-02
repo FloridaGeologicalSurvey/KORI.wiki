@@ -13,6 +13,6 @@ The southern group consists of three sensors: one at Revell sink, a karst window
 * K Tunnel
 
 **Southern Group**
-* Revell Sink
+* [Revell Sink](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Revell-Sink)
 * Spring Creek 1
 * Spring Creek 10
