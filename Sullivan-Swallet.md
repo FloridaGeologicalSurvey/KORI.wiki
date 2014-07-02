@@ -23,5 +23,5 @@ _Service History, Surface Network:_
 >>Serial Number: 165426  
 >>Database Deploy Key: 33  
 
-Example SQL query
-`SELECT * FROM insitu WHERE (deploy_key = 1 OR deploy_key = 33`) AND date_time BETWEEN "2008-12-10" AND "2013-12-31"`
+Example SQL query:  
+`SELECT * FROM insitu WHERE (deploy_key = 1 OR deploy_key = 33) AND date_time BETWEEN "2008-12-10" AND "2013-12-31"`
