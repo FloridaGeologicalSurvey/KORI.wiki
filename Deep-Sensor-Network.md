@@ -6,7 +6,7 @@ The southern group consists of three sensors: one at Revell sink, a karst window
 
 **Northern Group**
 * AD Tunnel
-* D Tunnel
+* [D Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/D-Tunnel)
 * [B Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/B-Tunnel)
 * C Tunnel
 * AK Tunnel
