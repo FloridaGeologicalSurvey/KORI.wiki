@@ -26,5 +26,5 @@ From [Florida Geological Survey Bulletin 66 (Scott et. al 2003)](http://www.dep.
 
 External Links:  
 [Edward Ball Wakulla Springs State Park](http://www.floridastateparks.org/wakullasprings/)  
-[Video of WKPP divers exploring the karst conduits](http://youtu.be/JxVLVmq2SrM) near Wakulla Spring.
+[Video of WKPP divers exploring the karst conduits](http://youtu.be/j1ofvZE1YqE) near Wakulla Spring.
 
