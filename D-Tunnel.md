@@ -7,10 +7,7 @@ _Estimated Cross-section at sensor_: 129 ft^2 (WKPP Estimate; Kincaid 2009)
 
 
 
-_Site Description_: 
+_Site Description_:  
 D Tunnel begins approximately 1,000 ft southwest of the main vent of Wakulla springs in the junction of A tunnel and the grand junction. This conduit runs north-northwest to south-southeast, with water flowing to the from north to south. 
-
-
-
 
 [Video of the WKPP divers exploring D tunnel](http://youtu.be/j1ofvZE1YqE)
