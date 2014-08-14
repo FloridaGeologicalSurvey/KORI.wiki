@@ -9,11 +9,11 @@ K Tunnel sensor sits about 100 yards upstream from the A-K junction, approximate
 
 K conduit shows a moderate response in flow velocity to recharge events, indicating that it is affected to some degree by run off. The minimum flow velocity of this conduit across all deployments and calibration states was 0.006 cm/s, a mean flow velocity of 5.309 cm/s, and a max flow velocity of 25.734 cm/s. Conductivity is relatively invariant, with a minimum reading of 0.1800 mmho/cm and a maximum reading of 1.0990 mmho/cm. 
 
-The temperature of the water in the conduit as represented in the database is somewhat problematic, and caution is advised when using the temperature data from the original deployment. The original Falmouth 2D-ACM (Deploy Key 2) was replaced with a new unit (Deploy Key 3) on 2008-05-18 due to a failing temperature transducer (Kincaid 2009, 3). The failing sensor can clearly be seen in the pattern of falling temperature values for the 2006-2008 period. 
+The temperature of the water in the conduit as represented in the database is somewhat problematic, and caution is advised when using the temperature data from the original deployment. The original Falmouth 2D-ACM (Deploy Key 9) was replaced with a new unit (Deploy Key 10) on 2008-05-18 due to a failing temperature transducer (Kincaid 2009, 3). The failing sensor can clearly be seen in the pattern of falling temperature values for the 2006-2008 period. 
 
-[![AVDIR](http://i.imgur.com/V8ZxyEW.png)](http://i.imgur.com/V8ZxyEW.png)
+[![AVDIR](http://i.imgur.com/oEFOWGY.png)](http://i.imgur.com/oEFOWGY.png)
   
-[![AVDIR](http://i.imgur.com/ZePgvhZ.png)](http://i.imgur.com/ZePgvhZ.png)
+[![AVDIR](http://i.imgur.com/ABAM1gk.png)](http://i.imgur.com/ABAM1gk.png)
 
 [![ASPD](http://i.imgur.com/tVnVTI7.png)](http://i.imgur.com/tVnVTI7.png)
 
@@ -25,10 +25,10 @@ The temperature of the water in the conduit as represented in the database is so
 _Service History, Deep Network:_
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2008-05-14 (2007 files currently missing)  
->>>Database Deploy Key: 2  
+>>>Database Deploy Key: 10  
   
 >>Date Range: 2008-05-18 to 2013-12-02  
->>>Database Deploy Key: 3  
+>>>Database Deploy Key: 9  
 
 __Example SQL Query__  
 `--Select All Calibrated Readings`  
