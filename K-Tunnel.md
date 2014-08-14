@@ -5,7 +5,7 @@ _Approximate Depth_: 290 ft. below top of water table
 _Estimated cross-section at sensor_: Not Available
 
 _Site Characterization_:  
-K Tunnel sensor sits about 100 yards upstream from the A-K junction in the K tunnel, approximately 2,650 ft south-southwest of the main vent of Wakulla springs. This conduit runs south to north. The extent of K conduit has been well explored. 
+K Tunnel sensor sits about 100 yards upstream from the A-K junction in the K tunnel, approximately 2,650 ft south-southwest of the main vent of Wakulla springs. This conduit runs south to north, roughly parallel to the A conduit, and the direction of flow is south to north. The extent of K conduit has been well explored. 
 
 K conduit shows a moderate response in flow velocity and temperature to recharge events, indicating that it is affected to some degree by run off. The minimum flow velocity of this conduit across all deployments and calibration states was 0.021 cm/s, a mean flow velocity of 3.614 cm/s, and a max flow velocity of 12.219 cm/s. Conductivity is relatively invariant, with a minimum reading of 0.1660 mmho/cm and a maximum reading of 0.9460 mmho/cm. 
 
