@@ -5,7 +5,7 @@ _Approximate Depth_: 290 ft. below top of water table
 _Estimated cross-section at sensor_: Not Available
 
 _Site Characterization_:  
-The AK tunnel sensor sits about 100 yards upstream from the A-K junction in A tunnel, approximately 2,650 ft south-southwest of the main vent of Wakulla springs. This conduit runs south to north, with the direction of flow running to the north. The extent of A conduit has been well explored.
+The AK tunnel sensor sits about 100 yards upstream from the A-K junction in A tunnel, approximately 2,650 ft south-southwest of the main vent of Wakulla springs. This conduit runs south to north, roughly parallel to the K tunnel, with the direction of flow running to the north. The extent of A conduit has been well explored.
 
 A conduit shows a moderate response in flow velocity to recharge events, indicating that it is affected to some degree by run off. The minimum flow velocity of this conduit across all deployments and calibration states was 0.006 cm/s, a mean flow velocity of 5.309 cm/s, and a max flow velocity of 25.734 cm/s. Conductivity is relatively invariant, with a minimum reading of 0.1800 mmho/cm and a maximum reading of 1.0990 mmho/cm. 
 
