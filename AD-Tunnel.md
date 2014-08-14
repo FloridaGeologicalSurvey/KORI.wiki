@@ -24,7 +24,7 @@ The pressure readings at this sensor also shows a steady decline after 2008 as t
 
 _Service History, Deep Network:_
 >Falmouth 2D-ACM
->>Date Range: 2006-05-01 to 2013-12-02
+>>Date Range: 2006-05-01 to 2013-12-02  
 >>Database Deploy Key: 1
 
 __Example SQL Query__  
