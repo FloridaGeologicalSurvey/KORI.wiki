@@ -11,9 +11,9 @@ K conduit shows a moderate response in flow velocity to recharge events, indicat
 
 The temperature of the water in the conduit as represented in the database is somewhat problematic, and caution is advised when using the temperature data from the original deployment. The original Falmouth 2D-ACM (Deploy Key 2) was replaced with a new unit (Deploy Key 3) on 2008-05-18 due to a failing temperature transducer (Kincaid 2009, 3). The failing sensor can clearly be seen in the pattern of falling temperature values for the 2006-2008 period. 
 
-[![AVDIR](http://i.imgur.com/uBVmjXp.png)](http://i.imgur.com/uBVmjXp.png)
+[![AVDIR](http://i.imgur.com/V8ZxyEW.png)](http://i.imgur.com/V8ZxyEW.png)
   
-[![AVDIR](http://i.imgur.com/lsAxysd.png)](http://i.imgur.com/lsAxysd.png)
+[![AVDIR](http://i.imgur.com/ZePgvhZ.png)](http://i.imgur.com/ZePgvhZ.png)
 
 [![ASPD](http://i.imgur.com/tVnVTI7.png)](http://i.imgur.com/tVnVTI7.png)
 
@@ -26,7 +26,8 @@ _Service History, Deep Network:_
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2008-05-14 (2007 files currently missing)  
 >>>Database Deploy Key: 2  
->>Date Range: 2008-05-18 to 2013-12-02
+  
+>>Date Range: 2008-05-18 to 2013-12-02  
 >>>Database Deploy Key: 3  
 
 __Example SQL Query__  
