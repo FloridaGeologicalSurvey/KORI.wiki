@@ -5,7 +5,7 @@ Geographically, the deep sensors are divided into two groups: the northern group
 The southern group consists of three sensors: one at Revell sink, a karst window located on private land; and two in vents in the [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek).
 
 **Northern Group**
-* [AD Tunnel[(https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)
+* [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)
 * [D Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/D-Tunnel)
 * [B Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/B-Tunnel)
 * [C Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/C-Tunnel)
