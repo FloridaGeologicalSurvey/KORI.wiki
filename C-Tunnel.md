@@ -15,6 +15,8 @@ C, like B conduit, is dominated by groundwater flow, and shows little sensitivit
 
 Note there is a presumed bad conductivity value recorded by this sensor at 2012-02-09 19:21:19 UTC that does not agree with any other data collected by this sensor. The pressure readings at this sensor also show a steady decline even during the calibration period that is similar to that of a failing pressure transducer (cf. B conduit pressure data).
 
+[![AVDIR](http://i.imgur.com/EzTE9fs.png)](http://i.imgur.com/EzTE9fs.png)  
+
 [![ASPD](http://i.imgur.com/k9D2Tk2.png)](http://i.imgur.com/k9D2Tk2.png)
 
 [![COND](http://i.imgur.com/hipOCBK.png)](http://i.imgur.com/hipOCBK.png)
