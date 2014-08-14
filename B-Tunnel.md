@@ -15,6 +15,8 @@ This conduit is dominated by groundwater flow, and shows little sensitivity to r
 
 Note there is a known bad row recorded by this sensor at 2008-07-30 18:02:15 UTC that does not agree with any other data collected by this sensor. The pressure readings at this sensor also shows a steady decline after 2008 as the pressure transducer began to fail.
 
+[![AVDIR](http://i.imgur.com/IjgENUz.png)](http://i.imgur.com/IjgENUz.png)  
+
 [![ASPD](http://i.imgur.com/7n7wrfP.png)](http://i.imgur.com/7n7wrfP.png)
 
 [![COND](http://i.imgur.com/njjvQh9.png)](http://i.imgur.com/njjvQh9.png)
