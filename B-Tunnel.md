@@ -24,7 +24,7 @@ Note there is a known bad row recorded by this sensor at 2008-07-30 18:02:15 UTC
 
 _Service History, Deep Network:_
 >Falmouth 2D-ACM
->>Date Range: 2006-05-01 to 2013-12-02
+>>Date Range: 2006-05-01 to 2013-12-02  
 >>Database Deploy Key: 4
 
 __Example SQL Query__  
