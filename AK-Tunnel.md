@@ -15,11 +15,11 @@ The temperature of the water in the conduit as represented in the database is so
   
 [![AVDIR](http://i.imgur.com/ZePgvhZ.png)](http://i.imgur.com/ZePgvhZ.png)
 
-[![ASPD](http://i.imgur.com/tVnVTI7.png)](http://i.imgur.com/tVnVTI7.png)
+[![ASPD](http://i.imgur.com/zS75yxF.png)](http://i.imgur.com/zS75yxF.png)
 
-[![COND](http://i.imgur.com/sWkX4XF.png)](http://i.imgur.com/sWkX4XF.png)
+[![COND](http://i.imgur.com/6YNEWo2.png)](http://i.imgur.com/6YNEWo2.png)
 
-[![TEMP](http://i.imgur.com/1IvfKiV.png)](http://i.imgur.com/1IvfKiV.png)
+[![TEMP](http://i.imgur.com/LQHvsV8.png)](http://i.imgur.com/LQHvsV8.png)
 
 
 _Service History, Deep Network:_
