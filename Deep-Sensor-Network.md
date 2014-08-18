@@ -17,5 +17,6 @@ The southern group consists of three sensors: one at Revell sink, a karst window
 * Spring Creek 1
 * Spring Creek 10  
   
-**Spatial Data**
+**Spatial Data**  
+* [Conduit Network (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/conduit_network.geojson)  
 * [Deep Network Points (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/deep_network.geojson)  
