@@ -2,8 +2,10 @@ The Deep Sensor Network consists of 9 [Falmouth 2D-ACM sensors](https://github.c
 
 Geographically, the deep sensors are divided into two groups: the northern group and the southern group. The northern group sensors are located in the major karst conduits that feed into the main vent of Wakulla Spring: A, B, C, D, and K conduits.
 
-The southern group consists of three sensors: one at Revell sink, a karst window located on private land; and two in vents in the [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek).
-
+The southern group consists of three sensors: one at Revell sink, a karst window located on private land; and two in vents in the [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek).  
+  
+Note that because these sensors are installed some 270+ ft below land surface, the locations of the sensors both in the wiki and in the geojson files are approximate locations.  
+  
 **Northern Group**
 * [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)
 * [D Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/D-Tunnel)
