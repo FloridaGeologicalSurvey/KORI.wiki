@@ -10,6 +10,7 @@
 * [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)  
 * [Spring Creek Complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek)  
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
+* [KORI GeoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json)  
   
 [**Deep Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)
 * [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)  
