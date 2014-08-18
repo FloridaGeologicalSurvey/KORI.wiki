@@ -5,7 +5,7 @@ _Approximate Depth_: 290 ft. below top of water table
 _Estimated cross-section at sensor_: 886 ft^2 (WKPP Est, Kincaid 2009)  
 
 ![Kincaid 2009](http://i.imgur.com/yBCjL4Q.png)  
-_Source_: Kincaid 2009, p3  
+_Source_: [Kincaid 2009, p3](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)    
   
 
 _Site Characterization_:  
