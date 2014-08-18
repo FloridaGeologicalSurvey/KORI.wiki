@@ -5,12 +5,12 @@
 * [Project History](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Project-History)  
 * [Bibliography](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
 * [WKP-HRDB](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB))  
+* [KORI GeoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
   
 **General Information**  
 * [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)  
 * [Spring Creek Complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek)  
-* [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
-* [KORI GeoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json)  
+* [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)   
   
 [**Deep Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)
 * [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)  
