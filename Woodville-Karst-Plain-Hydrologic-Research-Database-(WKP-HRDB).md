@@ -2,8 +2,14 @@ The Woodville Karst Plain Hydrologic Research Database (WKP-HRDB) is a PostGreSQ
 
 PostgreSQL can be obtained for free at the [PostgreSQL download page.](http://www.postgresql.org/download/). A tutorial for setting up a PostgreSQL server and accessing it is outside the scope of this wiki - however, PostgreSQL is well documented and new users should refer to [the PostgreSQL documentation](http://www.postgresql.org/docs/9.1/static/) for complete installation and setup instructions.  The administration tool pgAdmin III is installed by default with the installer, and is highly recommended for managing the database and viewing metadata.
 
+**Download and Importation Instructions**  
 The WKP-HRDB can be downloaded from:
-<ftp://ftp.dep.state.fl.us/pub/outgoing/FGS/KORI/>. Full metadata for columns and tables is listed in the table and column comments within the database.
+<ftp://ftp.dep.state.fl.us/pub/outgoing/FGS/KORI/>. Full metadata for columns and tables is listed in the table and column comments within the database. The following steps will allow you to import the WKP-HRDB into your local PostgreSQL database server:  
+  
+
+1. Download a copy of WKP-HRDB database to your local machine.  
+2. Create a new database on your PostgreSQL database server called "_wkp_hrdb_" using template1 as your template database and UTF-8 as your encoding scheme.
+3. Right click on the new database in pgAdmin III and select "restore". Point pgAdmin to your local copy of the database and click OK.  
   
 **Tables Currently in the WKP-HRDB**
 * _deploy_info_: The deploy info table holds deploy_key IDs for the sensor data. The deploy_key is necessary to access the sensor data from the individual tables.  
