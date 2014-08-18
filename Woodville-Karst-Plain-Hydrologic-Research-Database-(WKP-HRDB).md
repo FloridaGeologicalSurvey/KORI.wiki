@@ -10,19 +10,30 @@ The WKP-HRDB can be downloaded from: <ftp://ftp.dep.state.fl.us/pub/outgoing/FGS
 2. Create a new database on your PostgreSQL database server called "_wkp_hrdb_" using template1 as your template database and UTF-8 as your encoding scheme.
 3. Right click on the new database in pgAdmin III and select "restore". Point pgAdmin to your local copy of the database and click OK.  
   
+**Important TIMESTAMP WITH TIME ZONE information**  
+All dates and times in the WKP-HRDB are stored as the PostgreSQL type TIMESTAMP WITH TIME ZONE. All timestamps for sensor observations were converted to UTC before importation into the database. However, the PostgreSQL default installation sets the server timezone to the timezone of the local operating system; while the timestamps will be stored in UTC, any queries will return timestamps with the timezone of the server's operating system. This can be problematic in dealing with EST/EDT, as these can result in multiple observations for the same timestamp, so it is recommended UTC timestamps are always used when accessing and viewing the database.  
+  
+The default timezone for the database can be changed in one of two ways:  
+1. Alter the configuration files for PostgreSQL to set the default timezone to UTC. Refer to the PostgreSQL documentation on how to do this.  
+2. After restoring the wkp_hrdb database, execute the following SQL statement:  
+`ALTER DATABASE wkp_hrdb SET timezone TO UTC;`
+
+Additionally, when accessing the database from the client side (through R, python, etc.), the database server might convert timestamps to the timezone of your client's local OS. To prevent this, use the following SQL statement at the start of each new session with the database server, prior to executing any queries:  
+`SET SESSION TIME ZONE UTC;`  
+  
+This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT.  
+  
 **Tables Currently in the WKP-HRDB**
 * _deploy_info_: The deploy info table holds deploy_key IDs for the sensor data. The deploy_key is necessary to access the sensor data from the individual tables.  
 * _falmouth_: The famouth table holds the Falmouth 2D-ACM data. This data is indexed by the foreign key deploy_key, which is found in the deploy_info table.  
 * _usgs_groundwater_: The usgs_groundwater table contains data downloaded from the USGS on 2014-04-11. This table contains groundwater elevations from the USGS groundwater monitor well in Crawfordville for the period 2007-10-01 to 2014-04-11.  
-  
+ 
 **Coming Additions to the WKP-HRDB**
 * _insitu_: A table containing the FGS surficial network data from the insitu loggers. Planned for October.
 * _global_: A table containing the FGS surficial network data from the global loggers. Planned for October
 * _Various Dye Trace_: Table(s) containing the raw data for various dye traces conducted by the FGS. Planned for early 2015.
 * _Various CDO_: Table(s) containing various data from various NOAA Climate Data Office (CDO) sensors in the region. Planned for October
 * ...plus more as new data sources are found and imported.
-
-
 
 
 
