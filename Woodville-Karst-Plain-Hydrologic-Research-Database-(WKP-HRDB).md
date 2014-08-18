@@ -7,7 +7,7 @@ The WKP-HRDB can be downloaded from:
 <ftp://ftp.dep.state.fl.us/pub/outgoing/FGS/KORI/>. Full metadata for columns and tables is listed in the table and column comments within the database. The following steps will allow you to import the WKP-HRDB into your local PostgreSQL database server:  
   
 
-1. Download a copy of WKP-HRDB database to your local machine.  
+1. Download a copy of WKP-HRDB database to your local machine.  It is recommended that you use the .backup version as it is substantially smaller than the plain .sql version. However, if you experience problems with the .backup version, the .sql version is available.  
 2. Create a new database on your PostgreSQL database server called "_wkp_hrdb_" using template1 as your template database and UTF-8 as your encoding scheme.
 3. Right click on the new database in pgAdmin III and select "restore". Point pgAdmin to your local copy of the database and click OK.  
   
