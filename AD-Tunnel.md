@@ -5,9 +5,8 @@ _Approximate Depth_: 270 ft. below top of water table
 _Estimated cross-section at sensor_: 2404 ft^2 (WKPP Est, Kincaid 2009)  
 
 ![Kincaid 2009](http://i.imgur.com/UNkW3ag.png)  
-_Source_: Kincaid 2009, p3  
+_Source_: [Kincaid 2009, p3](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
   
-
 _Site Characterization_:  
 The AD tunnel sensor sits in the A tunnel about 100 yards upstream of the intersection of A and D tunnels; this location is approximately 1,200 ft. southwest of the main Wakulla vent. The A conduit runs south from the A-D intersection. This conduit is one of the better explored conduits and leads the the Q-terminus, which is the southern limit of exploration. 
   
