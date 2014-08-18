@@ -3,7 +3,7 @@
 **Information for Researchers**  
 * [How to Cite this Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project)  
 * [Project History](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Project-History)  
-* [Bibliography](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
+* [Selected Bibliography](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
 * [WKP-HRDB](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB))  
 * [KORI GeoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
   
