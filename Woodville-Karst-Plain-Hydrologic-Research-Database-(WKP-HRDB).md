@@ -11,14 +11,14 @@ The WKP-HRDB can be downloaded from: <ftp://ftp.dep.state.fl.us/pub/outgoing/FGS
 3. Right click on the new database in pgAdmin III and select "restore". Point pgAdmin to your local copy of the database and click OK.  
   
 **Important TIMESTAMP WITH TIME ZONE information**  
-All dates and times in the WKP-HRDB are stored as the PostgreSQL type TIMESTAMP WITH TIME ZONE. All timestamps for sensor observations were converted to UTC before importation into the database. However, the PostgreSQL default installation sets the server timezone to the timezone of the local operating system; while the timestamps will be stored in UTC, any queries will return timestamps with the timezone of the server's operating system. This can be problematic in dealing with EST/EDT, as these can result in multiple observations for the same timestamp, so it is recommended UTC timestamps are always used when accessing and viewing the database.  
+All dates and times in the WKP-HRDB are stored as the PostgreSQL type TIMESTAMP WITH TIME ZONE. All timestamps for sensor observations were converted to UTC before importation into the database. However, the PostgreSQL default installation sets the server timezone to the timezone of the local operating system; while the timestamps will be stored in UTC, any queries will return timestamps with the timezone of the server's operating system. This can be problematic in dealing with EST/EDT, as these can result in multiple observations for the same timestamp, and it is recommended UTC timestamps are always used when accessing and viewing the database.  
   
 The default timezone for the database can be changed in one of two ways:  
-1. Alter the configuration files for PostgreSQL to set the default timezone to UTC. Refer to the PostgreSQL documentation on how to do this.  
+1. Alter the postgresql.conf files for PostgreSQL and set the default timezone to UTC. Refer to the PostgreSQL documentation on how to do this.  This is preferred method, but not applicable if you have other databases that utilize timestamps on your database server.
 2. After restoring the wkp_hrdb database, execute the following SQL statement:  
 `ALTER DATABASE wkp_hrdb SET timezone TO UTC;`
 
-Additionally, when accessing the database from the client side (through R, python, etc.), the database server might convert timestamps to the timezone of your client's local OS. To prevent this, use the following SQL statement at the start of each new session with the database server, prior to executing any queries:  
+Additionally, when accessing the database from certain clients, the database server might convert timestamps to the timezone of your client's local OS. To prevent this, use the following SQL statement at the start of each new session with the database server, prior to executing any queries:  
 `SET SESSION TIME ZONE UTC;`  
   
 This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT.  
