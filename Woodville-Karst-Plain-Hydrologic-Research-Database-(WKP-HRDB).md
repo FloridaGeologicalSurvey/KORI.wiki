@@ -26,8 +26,8 @@ Additionally, when accessing the database from certain clients, the database ser
 This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT.  
   
 **Tables Currently in the WKP-HRDB**
-* _deploy_info_: The deploy info table holds deploy_key IDs for the sensor data. The deploy_key is necessary to access the sensor data from the individual tables.  
-* _falmouth_: The famouth table holds the Falmouth 2D-ACM data. This data is indexed by the foreign key deploy_key, which is found in the deploy_info table.  
+* _deploy_info_: The deploy info table holds deploy_key IDs for the sensor data. The deploy_info.deploy_key column is necessary to access the sensor data from the individual tables.  
+* _falmouth_: The famouth table holds the Falmouth 2D-ACM data. This data is indexed by the foreign key deploy_key, which is found in the deploy_info table. Specifications for these fields can be found in the column comments.  
 * _usgs_groundwater_: The usgs_groundwater table contains data downloaded from the USGS on 2014-04-11. This table contains groundwater elevations from the USGS groundwater monitor well in Crawfordville for the period 2007-10-01 to 2014-04-11.  
  
 **Coming Additions to the WKP-HRDB**
