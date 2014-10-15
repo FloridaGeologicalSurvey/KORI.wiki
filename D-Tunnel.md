@@ -1,4 +1,4 @@
-#Vitals
+##Vitals
   
 _Surface Network_: N/A  
 _Deep Network_: Active  
@@ -11,19 +11,19 @@ _Source_: [Kincaid 2009, p3](https://github.com/FloridaGeologicalSurvey/KORI/wik
 __Note: This cross-section and estimate applies only to records with a deploy key of 6__
   
 
-#Site Characterization 
+##Site Characterization 
   
 D Tunnel sensor sits about 100 yards upstream from the A-D junction, approximately 1,000 ft southwest of the main vent of Wakulla springs. This conduit runs north-northwest to south-southeast. The extent of D conduit is relatively unexplored. 
 
 D conduit shows a relative indifference to recharge events, indicating that it is primarily composed of groundwater. The minimum flow velocity of this conduit across all deployments and calibration states was 0.004 cm/s, a mean flow velocity of 1.549 cm/s, and a max flow velocity of 4.413 cm/s. Conductivity is also invariant, with a minimum reading of 0.2630 mmho/cm and a maximum reading of .3640 mmho/cm. The temperature of the water in the conduit shows a range of only 0.5° C, with a minimum temperature of 20.49° C and a maximum of 20.83° C.  
   
-#Quality Concerns  
+##Quality Concerns  
 
 Of all of the deep network sensors, the deployment history of the D location is the most complex. A sensor was originally deployed in this location on 2006-05-01 (Deploy Key 8). The sensor was subsequently replaced by the divers on 2007-12-17 due to a malfunction (Deploy Key 6). The replacement sensor subsequently stopped transmitting data on 2009-07-08, and the sensor was replaced yet again on 2011-07-12 (Deploy Key 7). 
 
 Caution is advised when using the directional data from these meters; the average direction of flow measurements from the three meters indicates that small changes in the location of the sensor within the conduit produced large changes in the direction of flow measured by the sensor. Additionally, these sensors should be reading a direction of flow from north or northwest to the south - currently, only the deploy key 6 readings show readings that approach the proper direction of flow. An issue has been opened in the issue tracker related to this problem: [see issue #3.](https://github.com/FloridaGeologicalSurvey/KORI/issues/3)  
   
-#Selected Plots  
+##Selected Plots  
   
 [![AVDIR](http://i.imgur.com/WpduDxg.png)](http://i.imgur.com/WpduDxg.png)
   
@@ -38,7 +38,7 @@ Caution is advised when using the directional data from these meters; the averag
 [![TEMP](http://i.imgur.com/eINKVyd.png)](http://i.imgur.com/eINKVyd.png)
 
 
-#Service History  
+##Service History  
 ###Deep Network  
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2006-12-05  
@@ -48,8 +48,8 @@ Caution is advised when using the directional data from these meters; the averag
 ###Surface Network  
 >None  
 
-#Example SQL query  
+##Example SQL query  
 
 
-#Example R Query 
+##Example R Query 
   
