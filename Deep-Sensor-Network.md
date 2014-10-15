@@ -10,6 +10,13 @@ Geographically, the deep sensors are divided into two groups: the northern group
 The southern group consists of three sensors: one at Revell sink, a karst window located on private land; and two in vents in the [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek).  
   
 Note that because these sensors are installed some 270+ ft below land surface, determining their exact geographic location is difficult; the locations of the sensors both in the wiki and in the geojson files are approximate locations.  
+
+#Data Coverage and Quality  
+
+> ####*Data Coverage in the WKP-HRDB (falmouth table)*
+> [![Falmouth Table Coverage](http://i.imgur.com/Fwi9cU1.png)](http://i.imgur.com/Fwi9cU1.png)  
+
+#Sites  
   
 **Northern Group**
 * [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)
