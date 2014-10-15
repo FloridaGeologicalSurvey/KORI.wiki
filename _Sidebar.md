@@ -12,7 +12,7 @@
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)   
 
 **Woodville Karst Plain Hydrologic Research Database**
-* [WKP-HRDB General Info](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB)  
+* [WKP-HRDB General Info](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB))
 * Installation Procedure and Notes
 * Using R  
   
