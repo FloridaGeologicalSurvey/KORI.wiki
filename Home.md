@@ -13,8 +13,9 @@ Researchers interested in using this data for publication should see [How To Cit
 
 **Woodville Karst Plain Hydrologic Research Database**
 * [WKP-HRDB General Information](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database)  
-*Installation Example and Notes  
-*Table Notes and Relationship Diagrams  
+* Installation Procedure and Notes  
+* Using R  
+
 
 **FGS Hydrologic Sensor Network**  
 * [Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
