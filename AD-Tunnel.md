@@ -1,6 +1,7 @@
-AD Tunnel  
+AD (Deep)
 ===  
   
+#Vital Stats  
 
 _Surface Network_: N/A  
 _Deep Network_: Active  
@@ -11,12 +12,15 @@ _Estimated cross-section at sensor_: 2404 ft^2 (WKPP Est, Kincaid 2009)
 ![Kincaid 2009](http://i.imgur.com/UNkW3ag.png)  
 _Source_: [Kincaid 2009, p3](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
   
-_Site Characterization_:  
+#Site Characterization  
 The AD tunnel sensor sits in the A tunnel about 100 yards upstream of the intersection of A and D tunnels; this location is approximately 1,200 ft. southwest of the main Wakulla vent. The A conduit runs south from the A-D intersection. This conduit is one of the better explored conduits and leads the the Q-terminus, which is the southern limit of exploration. 
   
 This conduit shows a strong response to recharge events. The predominant direction of flow at this sensor is to the northwest, with a minimum flow velocity of 0.019 cm/s, a mean flow velocity of 6.921 cm/s, and a max flow velocity of 37.935 cm/s for all measurements. Conductivity is relatively invariant, with a minimum reading of 0.1850 mmho/cm and a maximum reading of 1.0480 mmho/cm. The temperature of the water in the conduit shows a strong response to recharge events, with a minimum temperature of 18.54° C and a maximum of 22.20° C; additionally, a clear seasonal pattern can be seen in the temperature data from this sensor.
 
+#Quality Concerns  
 The pressure readings at this sensor also shows a steady decline after 2008 as the pressure transducer began to fail, a pattern that is typical in the deep network sensors that go long periods without servicing.
+  
+#Selected Plots  
 
 [![AVDIR](http://i.imgur.com/p4VQFb6.png)](http://i.imgur.com/p4VQFb6.png)  
 
@@ -27,7 +31,7 @@ The pressure readings at this sensor also shows a steady decline after 2008 as t
 [![TEMP](http://i.imgur.com/76adgVL.png)](http://i.imgur.com/76adgVL.png)
 
 
-_Service History, Deep Network:_
+#_Service History, Deep Network:_
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2013-12-02  
 >>Database Deploy Key: 1
