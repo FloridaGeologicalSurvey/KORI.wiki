@@ -3,14 +3,18 @@
 **Information for Researchers**  
 * [How to Cite this Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project)  
 * [Project History](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Project-History)  
-* [Selected Bibliography](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
-* [WKP-HRDB](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB))  
+* [Selected Bibliography](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)    
 * [KORI GeoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json) 
   
 **General Information**  
 * [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)  
 * [Spring Creek Complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek)  
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)   
+
+**Woodville Karst Plain Hydrologic Research Database**
+* [WKP-HRDB General Info](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB)  
+* Installation Procedure and Notes
+* Using R  
   
 [**Deep Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)
 * [AD Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AD-Tunnel)  
