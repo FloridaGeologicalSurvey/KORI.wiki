@@ -35,8 +35,8 @@ Note there is a presumed bad conductivity value recorded by this sensor at 2012-
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2013-01-10  
 
-#Example SQL Query  
+##Example SQL Query  
 
-#Example R Query  
+##Example R Query  
  
  
