@@ -5,13 +5,16 @@ This GitHub repository and Wiki are maintained by the [Florida Geological Survey
 Researchers interested in using this data for publication should see [How To Cite This Project](https://github.com/FloridaGeologicalSurvey/KORI/wiki/How-to-Cite-this-Project) for more information. Information about the WKP-HRDB, including the download location for the database, can be found at the [WKP-HRDB page](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database).
 
 **General Information**  
-* [WKP-HRDB](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database)  
 * [About the Florida Geological Survey](http://www.dep.state.fl.us/geology/aboutthefgs/index.htm)  
 * [Wakulla Spring](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Wakulla-Spring)  
 * [Spring Creek spring complex](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek) 
 * [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)  
 * [Bibliography of Selected Publications](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
 
+**Woodville Karst Plain Hydrologic Research Database**
+* [WKP-HRDB General Information](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database)  
+*Installation Example and Notes  
+*Table Notes and Relationship Diagrams  
 
 **FGS Hydrologic Sensor Network**  
 * [Surface Network](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
