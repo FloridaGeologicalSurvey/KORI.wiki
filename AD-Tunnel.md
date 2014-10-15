@@ -1,7 +1,7 @@
 AD (Deep)
 ===  
   
-#Vital Stats  
+#Vital
 
 _Surface Network_: N/A  
 _Deep Network_: Active  
