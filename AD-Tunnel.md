@@ -31,19 +31,24 @@ The pressure readings at this sensor also shows a steady decline after 2008 as t
 [![TEMP](http://i.imgur.com/76adgVL.png)](http://i.imgur.com/76adgVL.png)
 
 
-#_Service History, Deep Network:_
+#Service History  
+###Deep Network  
 >Falmouth 2D-ACM
 >>Date Range: 2006-05-01 to 2013-12-02  
->>Database Deploy Key: 1
+  
+###Surface Network  
+>None  
 
-__Example SQL Query__  
+
+#Example SQL Query  
+
 `--Select All Calibrated Readings`  
 `SELECT * FROM falmouth WHERE deploy_key=1 AND calibration=True`
 
-__Example R Query__  
+#Example R Query  
    `library(RPostgreSQL)`  
-    `con <- dbConnect(PostgreSQL(), host="host", user="user", password="password", dbname="wkp_hrdb")`  
-    `ad <- dbGetQuery(con, "SELECT date_time, cond, aspd, avdir, temp, calibration FROM falmouth WHERE  deploy_key=1")`  
-    `plot(ad$date_time, ad$cond, type="p", pch=20)`  
+    `con <- dbConnect(PostgreSQL(), host="host", user="user", password="password", dbname="database")`  
+    `ad <- dbGetQuery(con, "SELECT * FROM rfalmouth WHERE site_name = \'AD (Deep)\' AND var=\'aspd\';")`  
+    `plot(ad$date_time, ad$val, type="p", pch=".", col="green", ylab="Average Speed of Flow (cm/s)", xlab="Time")`  
   
 
