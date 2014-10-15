@@ -1,4 +1,4 @@
-#Vital Stats  
+#Vitals
   
 _Surface Network_: N/A  
 _Deep Network_: Active  
