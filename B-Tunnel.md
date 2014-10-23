@@ -1,3 +1,7 @@
+[![WKPP Divers Installing Flowmeter in B Conduit](http://i.imgur.com/l0H0vhF.jpg)](http://i.imgur.com/l0H0vhF.jpg)  
+**Image Credits: WKPP - Copyright David Rhea**  
+  
+
 ##Vitals  
   
 
