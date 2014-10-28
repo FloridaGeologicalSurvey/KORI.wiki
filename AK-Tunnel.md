@@ -4,7 +4,7 @@ _Surface Network_: N/A
 _Deep Network_: Active  
 _Approximate Location_: [30°13'41.972"N, 84°18'17.283"W](https://www.google.com/maps/place/30%C2%B013'42.0%22N+84%C2%B018'17.3%22W/@30.2283252,-84.3048008,2216m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)  
 _Approximate Depth_: 290 ft. below top of water table  
-_Estimated cross-section at sensor_: Not Available
+_Estimated cross-section at sensor_: 3680.4 ft^2 (est. WKPP, Geohydros)
 
 ##Site Characterization  
 
