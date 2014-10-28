@@ -3,7 +3,7 @@
 _Surface Network_: N/A  
 _Deep Network_: Active  
 _Approximate Location_: 
-_Approximate Depth_: 
+_Approximate Depth_:  
 _Estimated cross-section at sensor_: 616.4 ft^2 (WKPP Direct Measurement of Transect, Geohydros)  
 
 ##Site Characterization  
