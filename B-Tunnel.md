@@ -9,7 +9,7 @@ _Surface Network_: N/A
 _Deep Network_: Active  
 _Approximate Location_: [30°14'1.302"N, 84°18'6.336"W ](https://www.google.com/maps/place/30%C2%B014'01.3%22N+84%C2%B018'06.3%22W/@30.2345557,-84.3010003,917m/data=!3m1!1e3!4m2!3m1!1s0x0:0x0)  
 _Approximate Depth_: 290 ft. below top of water table  
-_Estimated cross-section at sensor_: 129 ft^2 (WKPP Est, Kincaid 2009)  
+_Estimated cross-section at sensor_: 129.3 ft^2 (WKPP Est, Geohydros)  
 
 ![Kincaid 2009](http://i.imgur.com/F5Ask0X.png)  
 _Source_: [Kincaid 2009, p3](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)    
