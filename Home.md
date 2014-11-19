@@ -12,7 +12,7 @@ Researchers interested in using this data for publication should see [How To Cit
 * [Bibliography of Selected Publications](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications)  
 
 **Woodville Karst Plain Hydrologic Research Database**
-* [WKP-HRDB General Information](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database)  
+* [WKP-HRDB General Information](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB)  
 * Installation Procedure and Notes  
 * Using R  
 
