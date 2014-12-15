@@ -20,7 +20,7 @@ According to diver surveys, the majority of C-Tunnel lies below 300 ft in depth 
   
 ### The Discovery of B & C-Tunnel  
   
-The discovery of C-Tunnel was actually precipitated by the fact that the water from this tunnel is dominated by groundwater flow rather than surface recharge.  B and C tunnels tend to run crystal clear and cool, even after heavy rainfall. The discovery of B and C tunnels are chronicled in [Stone (1993, pp 115-116)](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications):  
+The discovery of C-Tunnel was precipitated by the fact that the water from this tunnel is dominated by groundwater flow rather than surface recharge.  B and C tunnels tend to run crystal clear and cool, even after heavy rainfall. The discovery of B and C tunnels are chronicled in [Stone (1993, pp 115-116)](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Bibliography-of-Selected-Publications):  
   
 > [Sheck] Exley describes his first mission to this area:  
 >   
