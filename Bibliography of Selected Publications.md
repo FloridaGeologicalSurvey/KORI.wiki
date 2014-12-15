@@ -1,3 +1,5 @@
+# FGS Publications  
+  
 Kincaid, T.R., 2009, Report on tasks performed in 2008 under FGS contract GW272: Florida Geological Survey, unpublished report.
 
 [Lane, E., 1986, Karst in Florida: Florida Geological Survey Special Publication No. 29, 101 p. ](http://ufdc.ufl.edu/UF00000144/00001/1j)
@@ -10,5 +12,7 @@ Kincaid, T.R., 2009, Report on tasks performed in 2008 under FGS contract GW272:
 
 [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
 
-
+# Outside Publications  
+  
+Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
 
