@@ -22,6 +22,8 @@ The B tunnel sensor sits approximately 100 yards upstream of the intersection of
   
 This conduit is dominated by groundwater flow, and shows little sensitivity to recharge events. The predominant direction of flow at this sensor is to the southwest, with a minimum flow velocity of 5.016 cm/s, a mean flow velocity of 10.0777 cm/s, and a max flow velocity of 24.474 cm/s for all measurements. Both conductivity and temperature are relatively invariant: the minimum temperature is 20.46° C while the maximum is 20.70° C; the minimum conductivity is 0.2820 mmho/cm and the maximum conductivity is 0.3310 mmho/cm.
 
+For more information on the discovery of B and C tunnels, see "The Discovery of B & C Tunnels" section in the [C tunnel wiki page.](https://github.com/FloridaGeologicalSurvey/KORI/wiki/C-Tunnel)  
+
 #Quality Concerns  
   
 
