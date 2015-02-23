@@ -14,7 +14,7 @@ Note that because these sensors are installed some 270+ ft below land surface, d
 #Data Coverage and Quality  
 
 > ####*Data Coverage in the WKP-HRDB (falmouth table)*
-> [![Falmouth Table Coverage](http://i.imgur.com/Fwi9cU1.png)](http://i.imgur.com/Fwi9cU1.png)  
+> [![Falmouth Table Coverage](http://i.imgur.com/UzC8SH6.png)](http://i.imgur.com/UzC8SH6.png)  
 
 #Sites  
   
