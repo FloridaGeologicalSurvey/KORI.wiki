@@ -25,17 +25,9 @@ Additionally, when accessing the database from certain clients, the database ser
   
 This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT.  
   
-**Tables Currently in the WKP-HRDB**
-* _deploy_info_: The deploy info table holds deploy_key IDs for the sensor data. The deploy_info.deploy_key column is necessary to access the sensor data from the individual tables.  
-* _falmouth_: The famouth table holds the Falmouth 2D-ACM data that includes 1.57 million observations by the Falmouth sensors. This data is indexed by the foreign key deploy_key, which is found in the deploy_info table. Specifications for these fields can be found in the column comments.  
-* _usgs_groundwater_: The usgs_groundwater table contains data downloaded from the USGS on 2014-04-11. This table contains 55,3650 rows recording groundwater elevations, taken from the USGS groundwater monitor well in Crawfordville. This table covers the period 2007-10-01 to 2014-04-11.  
- 
-**Coming Additions to the WKP-HRDB**
-* _insitu_: A table containing the FGS surficial network data from the insitu loggers. Planned for October.
-* _global_: A table containing the FGS surficial network data from the global loggers. Planned for October
-* _Various Dye Trace_: Table(s) containing the raw data for various dye traces conducted by the FGS. Planned for early 2015.
-* _Various CDO_: Table(s) containing various data from various NOAA Climate Data Office (CDO) sensors in the region. Planned for October
-* ...plus more as new data sources are found and imported.
+**Database Diagram as of 2015-02-23**
+[![Diagram 2015-02-23](http://i.imgur.com/23kPhFS.png)](http://i.imgur.com/23kPhFS.png)
+
 
 
 
