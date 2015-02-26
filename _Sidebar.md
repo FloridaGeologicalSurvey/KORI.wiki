@@ -24,8 +24,7 @@
 * [K Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/K-Tunnel)  
 * [AK Tunnel](https://github.com/FloridaGeologicalSurvey/KORI/wiki/AK-Tunnel) 
 * [Revell Sink](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Revell-Sink)
-* Spring Creek 1  
-* Spring Creek 10  
+* [Spring Creek Complex, 1 & 10](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Spring-Creek) 
 * [Falmouth 2D-ACM](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Falmouth-2D-ACM)  
   
 [**Surface Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)  
