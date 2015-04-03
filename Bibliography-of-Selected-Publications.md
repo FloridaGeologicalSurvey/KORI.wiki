@@ -6,7 +6,7 @@ Kincaid, T.R., 2009, Report on tasks performed in 2008 under FGS contract GW272:
 
 [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
 
-[Rupert, F.R., 1988, The geology of Wakulla Springs: Florida Geological Survey Bulletin No. 60, 46 p.](http://ufdc.ufl.edu/UF00000239/00001)  
+[Rupert, F.R., 1988, The geology of Wakulla County, Florida. Florida Geological Survey Bulletin No. 60, 46 p.](http://ufdc.ufl.edu/UF00000239/00001)  
 
 [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
 
