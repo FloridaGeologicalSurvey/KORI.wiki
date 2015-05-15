@@ -15,6 +15,8 @@ A conduit shows a moderate response in flow velocity to recharge events, indicat
 ##Quality Concerns  
 The temperature of the water in the conduit as represented in the database is somewhat problematic, and caution is advised when using the temperature data from the original deployment. The original Falmouth 2D-ACM (Deploy Key 2) was replaced with a new unit (Deploy Key 3) on 2008-05-18 due to a failing temperature transducer (Kincaid 2009, 3). The failing sensor can clearly be seen in the pattern of falling temperature values for the 2006-2008 period. 
 
+**There is a serious known issue with the early deployment history of this sensor.** Please see the discussion outlined in [Issue #6](https://github.com/FloridaGeologicalSurvey/KORI/issues/6). Note that while this issue has been closed, it has not been satisfactorily resolved and caution should be used when using data from the original deployment of both the K and AK sensors. 
+
 ##Selected Plots  
   
 [![ASPD](http://i.imgur.com/zS75yxF.png)](http://i.imgur.com/zS75yxF.png)
