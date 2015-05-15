@@ -30,9 +30,6 @@ For more information on the discovery of B and C tunnels, see "The Discovery of 
 Note there is a known bad row recorded by this sensor at 2008-07-30 18:02:15 UTC that does not agree with any other data collected by this sensor. The pressure readings at this sensor also shows a steady decline after 2008 as the pressure transducer began to fail.
   
 ##Selected Plots  
-  
-
-[![AVDIR](http://i.imgur.com/IjgENUz.png)](http://i.imgur.com/IjgENUz.png)  
 
 [![ASPD](http://i.imgur.com/7n7wrfP.png)](http://i.imgur.com/7n7wrfP.png)
 
