@@ -23,7 +23,7 @@ The default timezone for the database can be changed in one of two ways:
 Additionally, when accessing the database from certain clients, the database server might convert timestamps to the timezone of your client's local OS. To prevent this, use the following SQL statement at the start of each new session with the database server, prior to executing any queries:  
 `SET SESSION TIME ZONE UTC;`  
   
-This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT.  
+This will ensure that the server always returns UTC timestamps to the client and that no problems occur with EST/EDT. Note that some "helpful" clients such as R will still automatically convert the UTC timestamps to your native OS timezone even if you set the session timezone in PostgreSQL. Solving this issues depends upon the specifics of your client application, and is outside the scope of this documentation.
   
 **Database Diagram as of 2015-02-23**
 [![Diagram 2015-02-23](http://i.imgur.com/23kPhFS.png)](http://i.imgur.com/23kPhFS.png)
