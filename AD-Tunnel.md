@@ -19,8 +19,6 @@ The pressure readings at this sensor also shows a steady decline after 2008 as t
   
 ##Selected Plots  
 
-[![AVDIR](http://i.imgur.com/p4VQFb6.png)](http://i.imgur.com/p4VQFb6.png)  
-
 [![ASPD](http://i.imgur.com/yDPmPUT.png)](http://i.imgur.com/yDPmPUT.png)
 
 [![COND](http://i.imgur.com/OyLZKVw.png)](http://i.imgur.com/OyLZKVw.png)
