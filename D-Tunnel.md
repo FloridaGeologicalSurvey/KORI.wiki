@@ -25,12 +25,6 @@ Caution is advised when using the directional data from these meters; the averag
   
 ##Selected Plots  
   
-[![AVDIR](http://i.imgur.com/WpduDxg.png)](http://i.imgur.com/WpduDxg.png)
-  
-[![AVDIR](http://i.imgur.com/ncI5AR1.png)](http://i.imgur.com/ncI5AR1.png)
-
-[![AVDIR](http://i.imgur.com/nVP7H6Y.png)](http://i.imgur.com/nVP7H6Y.png)
-
 [![ASPD](http://i.imgur.com/QlxD9E3.png)](http://i.imgur.com/QlxD9E3.png)
 
 [![COND](http://i.imgur.com/qmQwfMw.png)](http://i.imgur.com/qmQwfMw.png)
