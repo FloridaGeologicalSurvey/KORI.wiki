@@ -17,10 +17,6 @@ The temperature of the water in the conduit as represented in the database is so
 
 ##Selected Plots  
   
-[![AVDIR](http://i.imgur.com/V8ZxyEW.png)](http://i.imgur.com/V8ZxyEW.png)
-  
-[![AVDIR](http://i.imgur.com/ZePgvhZ.png)](http://i.imgur.com/ZePgvhZ.png)
-
 [![ASPD](http://i.imgur.com/zS75yxF.png)](http://i.imgur.com/zS75yxF.png)
 
 [![COND](http://i.imgur.com/6YNEWo2.png)](http://i.imgur.com/6YNEWo2.png)
