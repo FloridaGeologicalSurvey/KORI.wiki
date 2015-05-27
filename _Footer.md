@@ -1,1 +1,1 @@
-[![](http://i.imgur.com/t3Lc3UY.gif)](http://www.dep.state.fl.us/geology/)
+[![](http://i.imgur.com/1eY6Vzi.png)](http://www.dep.state.fl.us/geology/)
