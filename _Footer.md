@@ -1,1 +1,1 @@
-[![](http://i.imgur.com/1eY6Vzi.png)](http://www.dep.state.fl.us/geology/)
+[Florida Geological Survey](http://www.dep.state.fl.us/geology/)
