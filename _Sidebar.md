@@ -7,8 +7,8 @@
 * [[Selected Bibliography of Related Publications|Bibliography-of-Selected-Publications]]
 
 **WKP-HRDB**
-* [[Database Installation Notes|Database-Installation-Notes]]
-* [[Database Guide|Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB)]]   
+* [[PostgreSQL Installation Notes|Database-Installation-Notes]]
+* [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]   
 * Installing the rkori package  
  
 [**Deep Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)  
