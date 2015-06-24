@@ -4,5 +4,7 @@ There are known quality issues with the data recorded by the database a present,
 Integrated quality flags are slated for early 2016. For now, it is worth remembering to be cautious before accepting any data in this database as a given, and questions about data quality issues can be directed to seth [dot] bassett [at] dep [dot] state [dot] fl [dot] us. 
 
 ### Coverage Charts
+
+
 ####Falmouth Table (Deep Network)
-[![Falmouth Table Coverage](http://i.imgur.com/Fwi9cU1.png)](http://i.imgur.com/Fwi9cU1.png)
+[![Falmouth Table Coverage](http://i.imgur.com/UzC8SH6.png)](http://i.imgur.com/UzC8SH6.png)
