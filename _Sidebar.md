@@ -8,8 +8,9 @@
 
 **WKP-HRDB User Guide**
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
-* [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]   
-* Installing the rkori package  
+* [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]  
+* [[WKP-HRDB Organizational Reference|WKP-HRDB-Organizational-Reference]]  
+* rkori user guide
 
 **FGS Monitoring Sites**  
   * [[Deep Sensor Network|Deep-Sensor-Network]] 
