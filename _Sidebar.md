@@ -7,7 +7,7 @@
 * [[Selected Bibliography of Related Publications|Bibliography-of-Selected-Publications]]
 
 **WKP-HRDB**
-* Database Installation Notes 
+* [[Database Installation Notes|Database-Installation-Notes]
 * [[Database Guide|Woodville-Karst-Plain-Hydrologic-Research-Database-(WKP-HRDB)]]   
 * Installing the rkori package  
  
