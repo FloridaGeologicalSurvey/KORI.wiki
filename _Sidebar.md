@@ -6,30 +6,30 @@
 * [[How to Cite this Project|How-to-Cite-this-Project]]  
 * [[Selected Bibliography of Related Publications|Bibliography-of-Selected-Publications]]
 
-**WKP-HRDB**
+**WKP-HRDB User Guide**
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
 * [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]   
 * Installing the rkori package  
- 
-[**Deep Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Deep-Sensor-Network)  
-* [Karst Conduits](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Karst-Conduits)
-* [[Falmouth 2D-ACM|Falmouth-2D-ACM]] Locations 
-  * [[AD Tunnel|AD-Tunnel]]
-  * [[D Tunnel|D-Tunnel]]
-  * [[B Tunnel|B-Tunnel]]
-  * [[C Tunnel|C-Tunnel]]
-  * [[K Tunnel|K-Tunnel]]
-  * [[AK Tunnel|AK-Tunnel]]
-  * [[Revell Sink|Revell-Sink]]
-  * [[Spring Creek Complex, 1 & 10|Spring-Creek)  
-   
-[**Surface Sensor Network**](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Surface-Network)
-* Insitu LevelTroll 500 locations  
-  * [[Punchbowl Sink|Punchbowl-Sink]]
-  * [[Revell Sink|Revell-Sink]]  
-  * [[Sullivan Swallet|Sullivan-Swallet]]  
-  * Lost Creek  
-  * Tobacco Sink  
-  * Turner Sink  
-  * St. Mark's River Rise
-  * [[Wakulla Spring|Wakulla-Spring]]
+
+**FGS Monitoring Sites**  
+  * [[Deep Sensor Network|Deep-Sensor-Network]] 
+  * [[Surface Sensor Network|Surface-Network]]  
+  * [[Karst Conduits|Karst-Conduits]]  
+  * [[Falmouth 2D-ACM|Falmouth-2D-ACM]] Locations 
+    * [[AD Tunnel|AD-Tunnel]]
+    * [[D Tunnel|D-Tunnel]]
+    * [[B Tunnel|B-Tunnel]]
+    * [[C Tunnel|C-Tunnel]]
+    * [[K Tunnel|K-Tunnel]]
+    * [[AK Tunnel|AK-Tunnel]]
+    * [[Revell Sink|Revell-Sink]]
+    * [[Spring Creek Complex, 1 & 10|Spring-Creek]]    
+  * Insitu LevelTroll 500 locations  
+    * [[Punchbowl Sink|Punchbowl-Sink]]
+    * [[Revell Sink|Revell-Sink]]  
+    * [[Sullivan Swallet|Sullivan-Swallet]]  
+    * Lost Creek  
+    * Tobacco Sink  
+    * Turner Sink  
+    * St. Mark's River Rise
+    * [[Wakulla Spring|Wakulla-Spring]]
