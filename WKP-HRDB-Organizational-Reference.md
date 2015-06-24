@@ -1,4 +1,4 @@
-#General Information and Organization
+##General Information
 
 The database currently holds two organizational schema. These schema are functional in that they separate primary data that was acquired by the Florida Geological Survey from data that was acquired from other public data sources.  
   
