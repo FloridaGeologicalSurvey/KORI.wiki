@@ -11,11 +11,6 @@ The southern group consists of three sensors: one at Revell sink, a karst window
   
 Note that because these sensors are installed some 270+ ft below land surface, determining their exact geographic location is difficult; the locations of the sensors both in the wiki and in the geojson files are approximate locations.  
 
-#Data Coverage and Quality  
-
-> ####*Data Coverage in the WKP-HRDB (falmouth table)*
-> [![Falmouth Table Coverage](http://i.imgur.com/UzC8SH6.png)](http://i.imgur.com/UzC8SH6.png)  
-
 #Sites  
   
 **Northern Group**
