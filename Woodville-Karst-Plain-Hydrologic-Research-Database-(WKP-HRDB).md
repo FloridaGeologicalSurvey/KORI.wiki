@@ -1,6 +1,4 @@
-The Woodville Karst Plain Hydrologic Research Database (WKP-HRDB) is a PostgreSQL 9.1.14 database designed to facilitate access to and manipulation of the Florida Geological Survey's sensor data, as well as other sources of open data in the immediate region of Wakulla Spring.  
-  
-PostgreSQL is an open-source, multi-OS database platform that supports access through many popular programming and statistical languages like Python and R. PostgreSQL can be obtained for free at the [PostgreSQL download page.](http://www.postgresql.org/download/). A tutorial for setting up a PostgreSQL server and accessing it is outside the scope of this wiki - however, PostgreSQL is well documented and new users should refer to [the PostgreSQL documentation](http://www.postgresql.org/docs/9.1/static/) for complete installation and setup instructions.  The administration tool pgAdmin III is installed by default with the installer, and is highly recommended for managing the database and viewing metadata.
+
 
 **Download and Importation Instructions**  
 The WKP-HRDB can be downloaded from: <ftp://ftp.dep.state.fl.us/pub/outgoing/FGS/KORI/>. Full metadata for columns and tables is listed in the table and column comments within the database. The following steps will allow you to import the WKP-HRDB into your local PostgreSQL database server:  
