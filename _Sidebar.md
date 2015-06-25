@@ -10,9 +10,9 @@
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
 * [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]  
 * [[WKP-HRDB Organizational Reference|WKP-HRDB-Organizational-Reference]]  
-* rkori user guide  
 * [[Data Inventory|Data-Inventory]]  
 * [[Statistical Atlas|Statistical-Atlas]]  
+* * rkori Tutorial
   
 **FGS Monitoring Sites**  
   * [[Deep Sensor Network|Deep-Sensor-Network]] 
