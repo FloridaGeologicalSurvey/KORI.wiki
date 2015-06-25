@@ -5,13 +5,13 @@ Integrated quality flags are slated for early 2016. For now, it is worth remembe
 
 # Data Coverage Information  
   
-##Falmouth Data (Deep Network)
+##Falmouth Data (public.falmouth)
 ###Spatial Coverage
 [![Falmouth Map](http://i.imgur.com/48QrJBE.jpg)](http://i.imgur.com/48QrJBE.jpg)
 ###Temporal Coverage
 [![Falmouth Table Coverage](http://i.imgur.com/kiQ3EjL.png)](http://i.imgur.com/kiQ3EjL.png)  
   
-##Insitu Data (Surface Network)
+##Insitu Data (public.insitu)
 Please note insitu data is neither complete nor verified as matching the raw data files. This data is slated to be completed by late 2015
   
 ###Spatial Coverage  
@@ -19,22 +19,7 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 
 ###Temporal Coverage  
 [![Insitu Table Coverage](http://i.imgur.com/Z8JD9eK.png)](http://i.imgur.com/Z8JD9eK.png)  
-  
-#Statistics and Graphs
 
-Various statistical graphs created over the course of working with the WKP-HRDB data.  
-  
-##Falmouth Boxplot Summaries
-Color ramp denotes year for the purposes of convenience.
+##USGS NWIS River Stage Data (extra.usgs_stage)
+[![USGS River Stage Data](http://i.imgur.com/8emqP8x.png)](http://i.imgur.com/8emqP8x.png)  
 
-###ASPD
-[![ASPD Boxplots](http://i.imgur.com/W8BOb8T.png)](http://i.imgur.com/W8BOb8T.png)  
-  
-###COND
-[![COND Boxplots](http://i.imgur.com/FCdGHLv.png)](http://i.imgur.com/FCdGHLv.png)
-
-###PRES
-[![COND Boxplots](http://i.imgur.com/ti9CpZ5.png)](http://i.imgur.com/ti9CpZ5.png)  
-
-###TEMP  
-[![TEMP Boxplots](http://i.imgur.com/3tg2yOt.png)](http://i.imgur.com/3tg2yOt.png)
