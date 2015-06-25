@@ -22,6 +22,9 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 
 Data in _extra_ was obtained from other public sources of data.  
 
+###Sensor locations for data in _extra_
+[![Sensor locations in _extra_](http://i.imgur.com/Du3pD7k.jpg)](http://i.imgur.com/Du3pD7k.jpg)  
+
 ###USGS NWIS River Stage Data (extra.usgs_stage)
 [![USGS River Stage Data](http://i.imgur.com/8emqP8x.png)](http://i.imgur.com/8emqP8x.png)  
 
