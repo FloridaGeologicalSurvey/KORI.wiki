@@ -12,6 +12,7 @@
 * [[WKP-HRDB Organizational Reference|WKP-HRDB-Organizational-Reference]]  
 * rkori user guide  
 * [[Data Inventory|Data-Inventory]]  
+* [[Statistical Atlas|Statistical-Atlas]]  
   
 **FGS Monitoring Sites**  
   * [[Deep Sensor Network|Deep-Sensor-Network]] 
