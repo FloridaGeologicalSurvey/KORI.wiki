@@ -10,7 +10,7 @@
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
 * [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]  
 * [[WKP-HRDB Organizational Reference|WKP-HRDB-Organizational-Reference]]  
-* [[Data Status Page|WKP-HRDB-Data-Status-Page]]  
+* [[Statistical Atlas|Statistical-Atlas]]  
 * rkori user guide
 
 **FGS Monitoring Sites**  
