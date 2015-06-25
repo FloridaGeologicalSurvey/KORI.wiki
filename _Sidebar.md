@@ -6,13 +6,13 @@
 * [[How to Cite this Project|How-to-Cite-this-Project]]  
 * [[Selected Bibliography of Related Publications|Bibliography-of-Selected-Publications]]
 
-**WKP-HRDB User Guide**
+**WKP-HRDB**
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
 * [[Importing the WKP-HRDB to PostgreSQL|Importing-the-WKP-HRDB]]  
 * [[WKP-HRDB Organizational Reference|WKP-HRDB-Organizational-Reference]]  
-* [[Statistical Atlas|Statistical-Atlas]]  
-* rkori user guide
-
+* rkori user guide  
+* [[Data Inventory|Data-Inventory]]  
+  
 **FGS Monitoring Sites**  
   * [[Deep Sensor Network|Deep-Sensor-Network]] 
   * [[Surface Sensor Network|Surface-Network]]  
