@@ -18,11 +18,11 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 
 [![Insitu Table Coverage](http://i.imgur.com/Z8JD9eK.png)](http://i.imgur.com/Z8JD9eK.png)  
 
-#Data in the _extra_ schema  
+#Data in _extra.*_
 
-Data in _extra_ was obtained from other public sources of data.  
+Data in _extra.*_ was obtained from other public sources of data.  
 
-###Sensor locations for data in _extra_
+###Sensor locations in _extra.*_
 [![Sensor locations in _extra_](http://i.imgur.com/Du3pD7k.jpg)](http://i.imgur.com/Du3pD7k.jpg)  
 
 ###USGS NWIS River Stage Data (extra.usgs_stage)
