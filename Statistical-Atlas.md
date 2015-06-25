@@ -18,4 +18,20 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 [![Insitu Map](http://i.imgur.com/mvfqOYI.jpg)](http://i.imgur.com/mvfqOYI.jpg)
 
 ###Temporal Coverage  
-[![Insitu Table Coverage](http://i.imgur.com/Z8JD9eK.png)](http://i.imgur.com/Z8JD9eK.png)
+[![Insitu Table Coverage](http://i.imgur.com/Z8JD9eK.png)](http://i.imgur.com/Z8JD9eK.png)  
+  
+#Statistics and Graphs
+
+Various statistical graphs created over the course of working with the WKP-HRDB data.  
+  
+##Falmouth Boxplot Summaries
+Color ramp denotes year for the purposes of convenience.
+
+###ASPD
+[![ASPD Boxplots](http://i.imgur.com/W8BOb8T.png)](http://i.imgur.com/W8BOb8T.png)  
+  
+###COND
+[![COND Boxplots](http://i.imgur.com/FCdGHLv.png)](http://i.imgur.com/FCdGHLv.png)
+
+###PRES
+[![COND Boxplots](http://i.imgur.com/ti9CpZ5.png)](http://i.imgur.com/ti9CpZ5.png)
