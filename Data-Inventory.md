@@ -25,3 +25,6 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 
 ##NOAA COOPS Tidal Stage Data (extra.coops)
 [![NOAA COOPS Tidal Data](http://i.imgur.com/TnUBCg4.png)](http://i.imgur.com/TnUBCg4.png)  
+
+##NOAA GHCN Climate Data (extra.ghcn)
+[![NOAA GHCN Tidal Data](http://i.imgur.com/U7jVYx4.png)](http://i.imgur.com/U7jVYx4.png)  
