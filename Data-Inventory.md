@@ -23,3 +23,5 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 ##USGS NWIS River Stage Data (extra.usgs_stage)
 [![USGS River Stage Data](http://i.imgur.com/8emqP8x.png)](http://i.imgur.com/8emqP8x.png)  
 
+##NOAA COOPS Tidal Stage Data (extra.coops)
+[![NOAA COOPS Tidal Data](http://i.imgur.com/TnUBCg4.png)](http://i.imgur.com/TnUBCg4.png)  
