@@ -1,9 +1,9 @@
-Various statistical graphs created over the course of working with the WKP-HRDB data.
+#KORI Statistical Atlas
+Various statistical graphs created over the course of working with the WKP-HRDB data. Credit and questions refer to footnote in bottom left-hand corner of images.  
+  
+##public.falmouth boxplot summaries  
 
-#Summary Boxplots of public.falmouth
- 
-##Falmouth Boxplot Summaries
-Color ramp denotes year for the purposes of convenience.
+Color ramp denotes year for convenience.
 
 ###ASPD
 [![ASPD Boxplots](http://i.imgur.com/W8BOb8T.png)](http://i.imgur.com/W8BOb8T.png)  
