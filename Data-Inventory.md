@@ -28,3 +28,6 @@ Please note insitu data is neither complete nor verified as matching the raw dat
 
 ##NOAA GHCN Climate Data (extra.ghcn)
 [![NOAA GHCN Tidal Data](http://i.imgur.com/U7jVYx4.png)](http://i.imgur.com/U7jVYx4.png)  
+
+##USGS Groundwater Monitor Data (extra.usgs_groundwater)
+[![USGS Groundwater Monitor Data](http://i.imgur.com/nFv5w2M.png)](http://i.imgur.com/nFv5w2M.png)
