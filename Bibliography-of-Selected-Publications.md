@@ -1,5 +1,5 @@
 ## FGS Publications  
-The Florida Geological Survey has a rich history of publications on the basic geology and hydrogeology of the state of Florida. The following section lists official FGS publications that concern Wakulla county, the Woodville Karst Plain, Wakulla Spring, and the Spring Creek spring complex. 
+The Florida Geological Survey has a rich history of publications concerning the basic geology and hydrogeology of the state of Florida. The following section lists official FGS publications that concern Wakulla county, the Woodville Karst Plain, Wakulla Spring, and the Spring Creek spring complex. 
 
 >[Cole, W.S. 1945. “Stratigraphic and Paleontologic Studies of Wells in Florida - No. 4, City of Tallahassee Water Well No. 6, Dale Mabry Field Water Well ‘B’,  Ravlin-Brown V.G. Phillips No. 1 Well.” Bulletin 28. Talllahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00000456/00001.)
 
