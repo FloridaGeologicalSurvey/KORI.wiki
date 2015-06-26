@@ -15,9 +15,9 @@ The Florida Geological Survey has a rich history of publications on the basic ge
 
 > [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
 
-# Independent research based on KORI primary data holdings  
+# Independent research by KORI affiliated researchers
 
-Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the researchers and contractors that worked with the FGS, funded by a series of pass-through grants administered by the FGS during the 2001-2012 period (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on their work with the FGS and are listed below.  
+Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS, funded by a series of pass-through grants administered by the FGS during the 2001-2012 period (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on their work with the FGS and are listed below.  
   
 These works represent the opinions of the authors alone, and do not necessarily represent the opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
@@ -25,12 +25,14 @@ These works represent the opinions of the authors alone, and do not necessarily 
   
 >[Loper, D.E., C.L. Werner, E. Chicken, G. Davies, and T. Kincaid. 2005. “Coastal Carbonate Aquifer Sensitivity to Tides.” Eos, Transactions, American Geophysical Union 86 (39): 353–57.](http://onlinelibrary.wiley.com/doi/10.1029/2005EO390001/abstract)
 
+>[Chicken, Eric, and David E. Loper. 2007. “Estimating Tidal Effects in Spring Discharge: A Multiscale Method Using Correlated Phenomenon.” Water Resources Research, no. 43. http://onlinelibrary.wiley.com/doi/10.1029/2006WR005117/full.](http://stat.fsu.edu/techreports/M973.pdf)  
+
 >[Kincaid, Todd R., and Christopher L. Werner. 2008. “Conduit Flow Paths and Conduit/Matrix Interactions Defined by Quantitative Groundwater Tracing in the Floridan Aquifer.” Sinkholes and the Engineering and Environmental Impacts of Karst, 288–302. doi:10.1061/41003(327)28.](http://dx.doi.org/10.1061/41003(327)28)
 
 >[Chicken, Eric, and Prabhakar Chalise. 2008. “Conduit Prevalence in the Woodville Karst Plain.” Sinkholes and the Engineering and Environmental Impacts of Karst, 303–12. doi:10.1061/41003(327)29.](http://stat.fsu.edu/techreports/M988.pdf)  
 
-# Outside Publications covering the WKP Area
- 
+# Outside Publications on the WKP region
+  
 >Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
 
 >Cao, Hongsheng, James B. Cowart, and John K. Osmond. 1999. “Uranium and Strontium Isotopic Geochemistry of Karst Waters, Leon Sinks Geological Area, Leon County, Florida.” Cave and Karst Science 26 (3): 101–6.
