@@ -15,9 +15,9 @@ The Florida Geological Survey has a rich history of publications on the basic ge
 
 > [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
 
-# Independent research by KORI affiliated researchers
+# Independent research by KORI/WKP Instrumentation Project Alumni
 
-Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS, funded by a series of pass-through grants administered by the FGS during the 2001-2012 period (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on their work with the FGS and are listed below.  
+Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on the work they did for the FGS.
   
 These works represent the opinions of the authors alone, and do not necessarily represent the opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
