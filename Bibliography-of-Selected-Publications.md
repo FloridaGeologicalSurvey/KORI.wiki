@@ -1,6 +1,8 @@
 # FGS Publications  
 The Florida Geological Survey has a rich history of publications on the basic geology and hydrogeology of the state of Florida. The following section lists official FGS publications that concern Wakulla county, the Woodville Karst Plain, Wakulla Spring, and the Spring Creek spring complex. 
 
+>[Cole, W.S. 1945. “Stratigraphic and Paleontologic Studies of Wells in Florida - No. 4, City of Tallahassee Water Well No. 6, Dale Mabry Field Water Well ‘B’,  Ravlin-Brown V.G. Phillips No. 1 Well.” Bulletin 28. Talllahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00000456/00001.)
+
 > [Healy, H.G. 1975. “Terraces and Shorelines of Florida.” Florida Bureau of Geology Map Series. Tallahassee, FL: Florida Geological Survey.](http://ufdc.ufl.edu/UF90000326/00001)  
 
 > [Lane, E., 1986, Karst in Florida: Florida Geological Survey Special Publication No. 29, 101 p. ](http://ufdc.ufl.edu/UF00000144/00001/1j)
@@ -9,15 +11,23 @@ The Florida Geological Survey has a rich history of publications on the basic ge
   
 >[Rupert, Frank. 1988. “The Geology of Wakulla Springs.” Open File Report 22. Tallahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00001021/00001)
 
+>[Rupert, Frank. 1991. “Lithology and Palynology of Cave Floor Sediment Cores from Wakulla Spring, Wakulla County, Florida.” Open File Report 47. Tallahassee, Fl: Florida Geological Survey. ](http://ufdc.ufl.edu/UF00001046/00001)
+
 > [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
 
 > [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
+  
+>[Florida Geological Survey. 2004. “Wakulla Springs Scientific Symposium, May 13, 2004.” Special Publication 56. Tallahassee, Fl: Florida Geological Survey.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP56WakullaSciSymp2004/) 
 
-> [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
+> [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)  
+  
+>[Florida Geological Survey. 2005. “4th Annual Hydrogeology Consortium Workshop: Solving Water Pollution Problems in the Wakulla Springshed of North Florida, May 11-13, 2005.” Special Publication 58. Tallahassee, Fl: Florida Geological Survey.](http://www.dep.state.fl.us/geology/publications/lop-04-09-15.pdf)
+
+
 
 # Independent research by KORI/WKP Instrumentation Project Alumni
 
-Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on the work they did for the FGS.
+Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS. 
   
 These works represent the opinions of the authors alone, and do not necessarily represent the opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
