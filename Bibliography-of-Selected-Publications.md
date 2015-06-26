@@ -1,4 +1,4 @@
-# FGS Publications  
+## FGS Publications  
 The Florida Geological Survey has a rich history of publications on the basic geology and hydrogeology of the state of Florida. The following section lists official FGS publications that concern Wakulla county, the Woodville Karst Plain, Wakulla Spring, and the Spring Creek spring complex. 
 
 >[Cole, W.S. 1945. “Stratigraphic and Paleontologic Studies of Wells in Florida - No. 4, City of Tallahassee Water Well No. 6, Dale Mabry Field Water Well ‘B’,  Ravlin-Brown V.G. Phillips No. 1 Well.” Bulletin 28. Talllahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00000456/00001.)
@@ -25,11 +25,11 @@ The Florida Geological Survey has a rich history of publications on the basic ge
 
 
 
-# Independent research by KORI/WKP Instrumentation Project Alumni
+## Independent research by KORI/WKP Instrumentation Project Alumni
 
-Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS. 
-  
-These works represent the opinions of the authors alone, and do not necessarily represent the opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
+Multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). The most notable of these researchers were Dr. Kincaid (HKI, Inc.), Dr. Chicken (FSU), and Dr. Loper (FSU), all of whom were under contract with the FGS at some point during theis period. 
+
+Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS; these works are listed below.  Please note that these articles represent the opinions of the authors alone, and do not necessarily represent the scientific opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
 >[Loper, D., and E. Chicken. 2005. “Analysis and Discussion of Karst Conduit Waves.” Sinkholes and Engineering and Environmental Impacts of Karst, 454–66. doi:10.1061/41003(327)43.](http://dx.doi.org/10.1061/41003(327)43)  
   
@@ -41,7 +41,7 @@ These works represent the opinions of the authors alone, and do not necessarily 
 
 >[Chicken, Eric, and Prabhakar Chalise. 2008. “Conduit Prevalence in the Woodville Karst Plain.” Sinkholes and the Engineering and Environmental Impacts of Karst, 303–12. doi:10.1061/41003(327)29.](http://stat.fsu.edu/techreports/M988.pdf)  
 
-# Outside Publications on the WKP region
+## Outside Publications on the WKP region
   
 >Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
 
@@ -52,3 +52,5 @@ These works represent the opinions of the authors alone, and do not necessarily 
 >[Davis, Hal. 2011. “The Interconnectedness Between Spring Creek Springs and Wakulla Spring and the Effects on Flow at Wakulla Spring.” http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf.](http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf)
 
 >[Dimova, Natasha T., William C. Burnett, and Kevin Speer. 2011. “A Natural Tracer Investigation of the Hydrological Regime of Spring Creek Springs, the Largest Submarine Spring System in Florida.” Continental Shelf Research 31: 731–38. doi:10.1016/j.csr.2011.01.010. ](http://dx.doi.org/10.1016/j.csr.2011.01.010) 
+
+##Recommended general readings on karst and karst hydrology 
