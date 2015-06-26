@@ -1,4 +1,6 @@
-The surface network consists of numerous Insitu Level TROLL level loggers, sited at various swallets and karst windows in the Woodville Karst Plain Area. These sensors monitor the water level in various karst features over time.
+The surface network consists of numerous Insitu LevelTroll 200 and LevelTroll 500 CTD level loggers that are sited at various swallets and karst windows in the Woodville Karst Plain Area. These sensors monitor the water level in various karst features over time.
+
+[![Surface Network](http://i.imgur.com/mvfqOYI.jpg)](http://i.imgur.com/mvfqOYI.jpg)
 
 **Active Sites**  
 [Punchbowl Sink](https://github.com/FloridaGeologicalSurvey/KORI/wiki/Punchbowl-Sink)  
