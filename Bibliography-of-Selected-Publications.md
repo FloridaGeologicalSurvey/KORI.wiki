@@ -29,7 +29,9 @@ The Florida Geological Survey has a rich history of publications concerning the 
 
 Multiple researchers and contractors that worked with the FGS in trying to understand the hydrogeology of the WKP region during the 2001-2012, funded by a series of pass-through grants (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). The most notable of these researchers were Dr. Kincaid (HKI, Inc.), Dr. Chicken (FSU), and Dr. Loper (FSU), all of whom were under contract with the FGS at some point during theis period. 
 
-Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS; these works are listed below.  Please note that these articles represent the opinions of the authors alone, and do not necessarily represent the scientific opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
+Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS; these works are listed below.  
+  
+Please note that these articles represent the opinions of the authors alone, and do not necessarily represent the scientific opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
 >[Loper, D., and E. Chicken. 2005. “Analysis and Discussion of Karst Conduit Waves.” Sinkholes and Engineering and Environmental Impacts of Karst, 454–66. doi:10.1061/41003(327)43.](http://dx.doi.org/10.1061/41003(327)43)  
   
@@ -47,10 +49,31 @@ Many of these researchers went on to independently publish articles based on or 
 
 >Cao, Hongsheng, James B. Cowart, and John K. Osmond. 1999. “Uranium and Strontium Isotopic Geochemistry of Karst Waters, Leon Sinks Geological Area, Leon County, Florida.” Cave and Karst Science 26 (3): 101–6.
 
->[Wisenbaker, Michael. 2004. “Exploration History of the WKP: A Capsule History of Cave Exploration in the Woodville Karst Plain and the WKPP.” Global Underwater Explorers. https://www.globalunderwaterexplorers.org/content/exploration-history-wkp.](https://www.globalunderwaterexplorers.org/content/exploration-history-wkp)
+>[Wisenbaker, Michael. 2004. “Exploration History of the WKP: A Capsule History of Cave Exploration in the Woodville Karst Plain and the WKPP.” Global Underwater Explorers. https://www.globalunderwaterexplorers.org/content/exploration-history-wkp.](https://www.globalunderwaterexplorers.org/content/exploration-history-wkp) 
+
+>Florea, Lee J., Beth Fratesi, and Todd A. Chavez. 2005. “The Reflection of Karst in the Online Mirror: A Survey within Scientific Databases, 1960-2005.” Journal of Cave and Karst Studies 69 (1): 229–36.
+
+>[Florea, Lee J., and H.L. Vacher. 2006. “Cave Levels, Marine Terraces, Paleoshorelines and the Water Table in Peninsular Florida.” Archives of Climate Change in Karst, 188–92.](http://digitalcommons.wku.edu/geog_fac_pub/5)
+
+> Fleury, Perrine, Michel Bakalowicz, and Ghislain de Marsily. 2007. “Submarine Springs and Coastal Karst Aquifers: A Review.” Journal of Hydrogeology, no. 339: 79–92. doi:10.1016/j.jhydrol.2007.03.009.
 
 >[Davis, Hal. 2011. “The Interconnectedness Between Spring Creek Springs and Wakulla Spring and the Effects on Flow at Wakulla Spring.” http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf.](http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf)
 
 >[Dimova, Natasha T., William C. Burnett, and Kevin Speer. 2011. “A Natural Tracer Investigation of the Hydrological Regime of Spring Creek Springs, the Largest Submarine Spring System in Florida.” Continental Shelf Research 31: 731–38. doi:10.1016/j.csr.2011.01.010. ](http://dx.doi.org/10.1016/j.csr.2011.01.010) 
 
+>[Davis, Hal, and Richard Verdi. 2013. “Groundwater Cycling Between a Submarine Spring and an Inland Fresh Water Spring.” Goundwater 52 (5): 705–16. doi:10.1111/gwat.12125.](http://onlinelibrary.wiley.com/doi/10.1111/gwat.12125/abstract)
+
 ##Recommended general readings on karst and karst hydrology 
+
+>[US Army Coprs of Engineers. 1975. Hydrologic Frequency Analysis. Vol. 3. Hydrologic Engineering Methods for Water Resources Development HEC-IHD-0300. Davis, CA: Institute for Water Resources.](http://www.hec.usace.army.mil/publications/IHDVolumes/IHD-3.pdf)
+
+>[Helsel, D.R., and R.M Hirsch. 2002. Statistical Methods in Water Resources. Vol. 4. Statistical Methods in Water Resources. U.S. Geological Survey. ](http://pubs.usgs.gov/twri/twri4a3/)  
+
+>Kresic, Neven. 2007. Hydrogeology and Groundwater Modeling. 2nd ed. Boca Raton, LA: CRC Press.  
+
+>Kresic, Neven. 2013. Water in Karst: Management, Vulnerability, and Restoration. New York: McGraw Hill.  
+  
+>Kresic, Neven, and Alex Mikszewski. 2013. Hydrogeological Conceptual Site Models: Data Analysis and Visualization. Boca Raton, LA: CRC Press.
+
+>Weary, David J., and Doctor, Daniel H. 2014. “Karst in the United States: A Digital Map Compilation and Database.” 2014-1156. Open-File Report. Reston, VA: U.S. Geological Survey.
+
