@@ -5,7 +5,7 @@
 * [[Project History|Project-History]]
 * [[How to Cite this Project|How-to-Cite-this-Project]]  
 * [[Selected Bibliography of Related Publications|Bibliography-of-Selected-Publications]]  
-* [KORI geoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/json)
+* [KORI geoJSON Repository](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/geojson)
 
 **WKP-HRDB**
 * [[PostgreSQL Installation Notes|Database-Installation-Notes]]
