@@ -1,8 +1,10 @@
 #Overview  
   
-The rkori package for R is my incipient collection of R functions for working with the WKP-HRDB data. At the moment, it only consists of three functions in total. All of these functions are high level convenience wrappers for retrieving, plotting, and manipulating data.  The idea behind sharing these functions with the wider world is to lower the barrier to entry for new researchers to work with this data. 
+The rkori package for R is my incipient collection of R functions for working with the WKP-HRDB data. At the moment, it only consists of three functions in total. All of these functions are high level convenience wrappers for retrieving, plotting, and manipulating data.  
+
+The idea behind sharing these functions with the wider world is to lower the barrier to entry for new researchers to work with this data, not software development. Yes, I know my code is fragile and ugly - I personally think that you, reading this right now, can do better, and should. And then you should follow up by forking the rkori repo, building better code than mine, and then merging your branch back in so that anyone can use your stuff. 
   
-The rkori package has a LOT of dependencies - ggplot2, RPostgreSQL, plyr, etc. On the bright side, all of the functions are fairly well documented with accompanying help files that can be accessed via ?
+In any event, the rkori package has a LOT of dependencies - ggplot2, RPostgreSQL, plyr, reshape2 - because these are the packages I use every day in working with this data. On a brighter note, all of the functions are fairly well documented with accompanying help files that can be accessed via ?.  
  
 These functions were written in R version 3.2.0 and the rkori package was built using roxygen. They have been tested and appear to work in RStudio build 0.99.447, but RStudio functionality is not guaranteed.  
   
@@ -49,7 +51,7 @@ At present (2015-06-26), I have only had time to write and document three functi
     #matplotfalmouth() constructs a ggplot style plot based upon data frame returned by getfalmouth()
     ?matplotfalmouth
     
-    #note that this function is not very robust and can produce odd outputs depending on what data the database returns
+    #this function is not very robust and can produce odd outputs depending on what data the database returns
     matplotfalmouth(fal)
     matplotfalmouth(fal.hourly)
     matplotfalmouth(fal.daily)
@@ -73,7 +75,7 @@ At present (2015-06-26), I have only had time to write and document three functi
     fal.aspd.hourly[1:50,]    
     
     #this is useful for running correlations, linear models, and other functions where the data needs to be in wide format by default
-    #note we slice exclude the first column using as slice, as this is a date_time column
+    #note we slice the dataframe to exclude the first column, as this is a date_time column
     cor(fal.aspd[,-1], use="pairwise.complete.obs", method="pearson")
     
     #using the hourly averages gives a substantially better correlation because we have more matching values to correlate
