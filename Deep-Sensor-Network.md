@@ -27,5 +27,5 @@ Note that because these sensors are installed some 270+ ft below land surface, d
 * Spring Creek 10  
   
 **Spatial Data**  
-* [Conduit Network (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/conduit_network.geojson)  
-* [Deep Network Points (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/blob/master/json/deep_network.geojson)  
+* [Conduit Network (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/geojson/conduit_network.geojson)  
+* [Deep Network Points (KORI geojson)](https://github.com/FloridaGeologicalSurvey/KORI/tree/master/geojson/deep_network.geojson)  
