@@ -1,18 +1,38 @@
 # FGS Publications  
   
-Kincaid, T.R., 2009, Report on tasks performed in 2008 under FGS contract GW272: Florida Geological Survey, unpublished report.
+> [Healy, H.G. 1975. “Terraces and Shorelines of Florida.” Florida Bureau of Geology Map Series. Tallahassee, FL: Florida Geological Survey.](http://ufdc.ufl.edu/UF90000326/00001)  
 
-[Lane, E., 1986, Karst in Florida: Florida Geological Survey Special Publication No. 29, 101 p. ](http://ufdc.ufl.edu/UF00000144/00001/1j)
+> [Lane, E., 1986, Karst in Florida: Florida Geological Survey Special Publication No. 29, 101 p. ](http://ufdc.ufl.edu/UF00000144/00001/1j)
 
-[Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
-
-[Rupert, F.R., 1988, The geology of Wakulla County, Florida. Florida Geological Survey Bulletin No. 60, 46 p.](http://ufdc.ufl.edu/UF00000239/00001)  
-
-[Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
-
-[Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
-
-# Outside Publications  
+> [Rupert, F.R., 1988, The geology of Wakulla County, Florida. Florida Geological Survey Bulletin No. 60, 46 p.](http://ufdc.ufl.edu/UF00000239/00001)  
   
-Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
+>[Rupert, Frank. 1988. “The Geology of Wakulla Springs.” Open File Report 22. Tallahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00001021/00001)
+
+> [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
+
+> [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
+
+> [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)
+
+# Independent research based on WKP-HRDB/KORI data holdings  
+
+Dr. Loper, Dr. Chicken, and Dr. Kincaid were among the researchers and contractors that worked with the FGS, funded by a series of pass-through grants administered by the FGS during the 2001-2012 period (see Frank Rupert's excellent discussion of the [[Project History|Project-History]] of the FGS led WKP instrumentation project). Many of these researchers went on to independently publish articles based on their work with the FGS and are listed below. These works represent the opinions of the authors alone, and do not necessarily represent the opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
+
+>[Loper, D., and E. Chicken. 2005. “Analysis and Discussion of Karst Conduit Waves.” Sinkholes and Engineering and Environmental Impacts of Karst, 454–66. doi:10.1061/41003(327)43.](http://dx.doi.org/10.1061/41003(327)43)  
+  
+>[Loper, D.E., C.L. Werner, E. Chicken, G. Davies, and T. Kincaid. 2005. “Coastal Carbonate Aquifer Sensitivity to Tides.” Eos, Transactions, American Geophysical Union 86 (39): 353–57.](http://onlinelibrary.wiley.com/doi/10.1029/2005EO390001/abstract)
+
+>[Kincaid, Todd R., and Christopher L. Werner. 2008. “Conduit Flow Paths and Conduit/Matrix Interactions Defined by Quantitative Groundwater Tracing in the Floridan Aquifer.” Sinkholes and the Engineering and Environmental Impacts of Karst, 288–302. doi:10.1061/41003(327)28.](http://dx.doi.org/10.1061/41003(327)28)
+
+>[Chicken, Eric, and Prabhakar Chalise. 2008. “Conduit Prevalence in the Woodville Karst Plain.” Sinkholes and the Engineering and Environmental Impacts of Karst, 303–12. doi:10.1061/41003(327)29.](http://stat.fsu.edu/techreports/M988.pdf)  
+  
+# Outside Publications covering the WKP Area
+ 
+>Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
+
+>Cao, Hongsheng, James B. Cowart, and John K. Osmond. 1999. “Uranium and Strontium Isotopic Geochemistry of Karst Waters, Leon Sinks Geological Area, Leon County, Florida.” Cave and Karst Science 26 (3): 101–6.
+
+>[Wisenbaker, Michael. 2004. “Exploration History of the WKP: A Capsule History of Cave Exploration in the Woodville Karst Plain and the WKPP.” Global Underwater Explorers. https://www.globalunderwaterexplorers.org/content/exploration-history-wkp.](https://www.globalunderwaterexplorers.org/content/exploration-history-wkp)
+
+>[Davis, Hal. 2011. “The Interconnectedness Between Spring Creek Springs and Wakulla Spring and the Effects on Flow at Wakulla Spring.” http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf.](http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf)
 
