@@ -16,7 +16,9 @@ The Florida Geological Survey has a rich history of publications concerning the 
 > [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
 
 > [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
-  
+
+> [Copeland, R.E. 2003. “Florida Spring Classification System and Spring Glossary.” Special Publication 52. Tallahassee, FL: Florida Geological Survey. ](http://www.dep.state.fl.us/geology/geologictopics/springs/sp_52.pdf)  
+
 >[Florida Geological Survey. 2004. “Wakulla Springs Scientific Symposium, May 13, 2004.” Special Publication 56. Tallahassee, Fl: Florida Geological Survey.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP56WakullaSciSymp2004/) 
 
 > [Scott et al., 2004, Springs of Florida: Florida Geological Survey Bulletin No. 66, 658 p.](http://www.dep.state.fl.us/geology/geologictopics/springs/bulletin66.htm)  
