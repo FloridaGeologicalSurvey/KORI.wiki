@@ -25,7 +25,7 @@ Working with HKI, later to become Geohydros, LLC, and in cooperation with the Fl
 * 2006: Tallahassee SE Farm sprayfield monitor wells1 –Wakulla Spring, B-Tunnel; 10.4 miles / 66.5 days (829 ft/day)
 * 2006: Tallahassee SE Farm sprayfield monitor wells2 –Wakulla Spring, B-Tunnel; 10.4 miles / 56 days (984 ft/day)
 * 2007: Turner Sink -Wakulla Spring; 3.5 miles / 12 days (1,540 ft/day)
-* 2007: Turner Sink –Spring Creek; 14 miles / 7 days (10, 560 ft/day)
+* 2007: Turner Sink –Spring Creek; 14 miles / 7 days (10, 560 ft/day) (_NB: SBD says he can find no reference for this dye trace)_
 * 2007: Turner Sink –Revel Sink; 12.5 miles / 40 days (1,650 ft/day)
 * 2008 & 2009: Lost Creek –Spring Creek & Wakulla Spring; 7.5 miles / 5 days (~1.5 miles/day); 7.75 miles / 47 days (~870 ft/day).
 * 2012: Bird Sink –Horn Spring, Rhodes Spring, St. Marks River Rise, Natural Bridge Sink, and Wakulla Spring; 11.8 52 days, 2,350 – 6,175 ft / day.  
