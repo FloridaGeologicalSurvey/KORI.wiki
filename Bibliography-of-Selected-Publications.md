@@ -35,15 +35,15 @@ Many of these researchers went on to independently publish articles based on or 
   
 Please note that these articles represent the opinions of the authors alone, and do not necessarily represent the scientific opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
 
->[Loper, D., and E. Chicken. 2005. “Analysis and Discussion of Karst Conduit Waves.” Sinkholes and Engineering and Environmental Impacts of Karst, 454–66. doi:10.1061/41003(327)43.](http://dx.doi.org/10.1061/41003(327)43)  
-  
 >[Loper, D.E., C.L. Werner, E. Chicken, G. Davies, and T. Kincaid. 2005. “Coastal Carbonate Aquifer Sensitivity to Tides.” Eos, Transactions, American Geophysical Union 86 (39): 353–57.](http://onlinelibrary.wiley.com/doi/10.1029/2005EO390001/abstract)
 
 >[Chicken, Eric, and David E. Loper. 2007. “Estimating Tidal Effects in Spring Discharge: A Multiscale Method Using Correlated Phenomenon.” Water Resources Research, no. 43. http://onlinelibrary.wiley.com/doi/10.1029/2006WR005117/full.](http://stat.fsu.edu/techreports/M973.pdf)  
 
->[Kincaid, Todd R., and Christopher L. Werner. 2008. “Conduit Flow Paths and Conduit/Matrix Interactions Defined by Quantitative Groundwater Tracing in the Floridan Aquifer.” Sinkholes and the Engineering and Environmental Impacts of Karst, 288–302. doi:10.1061/41003(327)28.](http://dx.doi.org/10.1061/41003(327)28)
-
 >[Chicken, Eric, and Prabhakar Chalise. 2008. “Conduit Prevalence in the Woodville Karst Plain.” Sinkholes and the Engineering and Environmental Impacts of Karst, 303–12. doi:10.1061/41003(327)29.](http://stat.fsu.edu/techreports/M988.pdf)  
+  
+>[Kincaid, Todd R., and Christopher L. Werner. 2008. “Conduit Flow Paths and Conduit/Matrix Interactions Defined by Quantitative Groundwater Tracing in the Floridan Aquifer.” Sinkholes and the Engineering and Environmental Impacts of Karst, 288–302. doi:10.1061/41003(327)28.](http://dx.doi.org/10.1061/41003(327)28)  
+  
+>[Loper, D., and E. Chicken. 2008. “Analysis and Discussion of Karst Conduit Waves.” Sinkholes and Engineering and Environmental Impacts of Karst, 454–66. doi:10.1061/41003(327)43.](http://dx.doi.org/10.1061/41003(327)43)  
 
 >[Dimova, Natasha T., William C. Burnett, and Kevin Speer. 2011. “A Natural Tracer Investigation of the Hydrological Regime of Spring Creek Springs, the Largest Submarine Spring System in Florida.” Continental Shelf Research 31: 731–38. doi:10.1016/j.csr.2011.01.010. ](http://dx.doi.org/10.1016/j.csr.2011.01.010) 
 
@@ -78,4 +78,3 @@ Please note that these articles represent the opinions of the authors alone, and
 >Kresic, Neven, and Alex Mikszewski. 2013. Hydrogeological Conceptual Site Models: Data Analysis and Visualization. Boca Raton, LA: CRC Press.
 
 >Weary, David J., and Doctor, Daniel H. 2014. “Karst in the United States: A Digital Map Compilation and Database.” 2014-1156. Open-File Report. Reston, VA: U.S. Geological Survey.
-
