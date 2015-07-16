@@ -45,6 +45,8 @@ Please note that these articles represent the opinions of the authors alone, and
 
 >[Chicken, Eric, and Prabhakar Chalise. 2008. “Conduit Prevalence in the Woodville Karst Plain.” Sinkholes and the Engineering and Environmental Impacts of Karst, 303–12. doi:10.1061/41003(327)29.](http://stat.fsu.edu/techreports/M988.pdf)  
 
+>[Dimova, Natasha T., William C. Burnett, and Kevin Speer. 2011. “A Natural Tracer Investigation of the Hydrological Regime of Spring Creek Springs, the Largest Submarine Spring System in Florida.” Continental Shelf Research 31: 731–38. doi:10.1016/j.csr.2011.01.010. ](http://dx.doi.org/10.1016/j.csr.2011.01.010) 
+
 ## Outside Publications on the WKP region
   
 >Stone, William C. (ed.), 1993, The Wakulla Springs project, The US Deep Caving Team (National Speleological Society).  
@@ -60,8 +62,6 @@ Please note that these articles represent the opinions of the authors alone, and
 > Fleury, Perrine, Michel Bakalowicz, and Ghislain de Marsily. 2007. “Submarine Springs and Coastal Karst Aquifers: A Review.” Journal of Hydrogeology, no. 339: 79–92. doi:10.1016/j.jhydrol.2007.03.009.
 
 >[Davis, Hal. 2011. “The Interconnectedness Between Spring Creek Springs and Wakulla Spring and the Effects on Flow at Wakulla Spring.” http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf.](http://www.floridasprings.org/downloads/florida_113_qg5bjxw6.pdf)
-
->[Dimova, Natasha T., William C. Burnett, and Kevin Speer. 2011. “A Natural Tracer Investigation of the Hydrological Regime of Spring Creek Springs, the Largest Submarine Spring System in Florida.” Continental Shelf Research 31: 731–38. doi:10.1016/j.csr.2011.01.010. ](http://dx.doi.org/10.1016/j.csr.2011.01.010) 
 
 >[Davis, Hal, and Richard Verdi. 2013. “Groundwater Cycling Between a Submarine Spring and an Inland Fresh Water Spring.” Goundwater 52 (5): 705–16. doi:10.1111/gwat.12125.](http://onlinelibrary.wiley.com/doi/10.1111/gwat.12125/abstract)
 
