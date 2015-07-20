@@ -11,7 +11,9 @@ The Florida Geological Survey has a rich history of publications concerning the 
   
 >[Rupert, Frank. 1988. “The Geology of Wakulla Springs.” Open File Report 22. Tallahassee, Fl: Florida Geological Survey.](http://ufdc.ufl.edu/UF00001021/00001)
 
->[Rupert, Frank. 1991. “Lithology and Palynology of Cave Floor Sediment Cores from Wakulla Spring, Wakulla County, Florida.” Open File Report 47. Tallahassee, Fl: Florida Geological Survey. ](http://ufdc.ufl.edu/UF00001046/00001)
+>[Rupert, Frank. 1991. “Lithology and Palynology of Cave Floor Sediment Cores from Wakulla Spring, Wakulla County, Florida.” Open File Report 47. Tallahassee, Fl: Florida Geological Survey. ](http://ufdc.ufl.edu/UF00001046/00001)  
+  
+>Rupert, Frank. 1993. “Geologic Map of Wakulla County, Florida.” Open File Map Series 30. Tallahassee, Fl: Florida Geological Survey.
 
 > [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
 
