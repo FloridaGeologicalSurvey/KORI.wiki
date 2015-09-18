@@ -15,7 +15,7 @@ Metadata for each detailing the unit of measurement recorded by a given column i
 Click for high-resolution version.  
 **Note:** Database diagram is currently NOT up to date. No underlying table relationships have changed. However, some tables in the _extra_ schema have changed names (e.g. _noaa_coops_ to _coops_) or new tables have been added.
 
-[Imgur](http://i.imgur.com/23kPhFS.png)(http://i.imgur.com/iJRwpig.png)  
+![Database Diagram](http://i.imgur.com/23kPhFS.png)
   
 ##The _public_ schema
 
