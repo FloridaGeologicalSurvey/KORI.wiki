@@ -27,8 +27,10 @@ The Florida Geological Survey has a rich history of publications concerning the 
 
 > [Schmidt, W., Lloyd, J.M. and Collier, C., 1998, The transactions of the Wakulla Springs Woodville Karst plain symposium: Florida Geological Survey Special Publication No. 46, 179 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP46WakullaSprsWKPsymp1998.pdf)
 
-> [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)
-
+> [Lane, E., 2001, The Spring Creek springs group, Wakulla county, Florida: Florida Geological Survey Special Publication No. 47, 36 p.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP47LaneSpringCreek.pdf)  
+  
+> [Scott, Tom M., Guy H. Means, Ryan C. Means, and Rebecca P. Meegan. 2002. “First Magnitude Springs of Florida.” Open File Report 85. Tallahassee, FL: Florida Geological Survey.](http://publicfiles.dep.state.fl.us/FGS/WEB/listpubs/OFR-85.pdf)  
+  
 > [Copeland, R.E. 2003. “Florida Spring Classification System and Spring Glossary.” Special Publication 52. Tallahassee, FL: Florida Geological Survey. ](http://www.dep.state.fl.us/geology/geologictopics/springs/sp_52.pdf)  
 
 >[Florida Geological Survey. 2004. “Wakulla Springs Scientific Symposium, May 13, 2004.” Special Publication 56. Tallahassee, Fl: Florida Geological Survey.](http://publicfiles.dep.state.fl.us/FGS/FGS_Publications/SP/SP56WakullaSciSymp2004/) 
@@ -47,7 +49,13 @@ Multiple researchers and contractors that worked with the FGS in trying to under
 Many of these researchers went on to independently publish articles based on or extending the work they did under contract with the FGS; these works are listed below.  
   
 Please note that these articles represent the opinions of the authors alone, and do not necessarily represent the scientific opinions of the Florida Geological Survey or the Florida Department of Environmental Protection.  
+  
+> [Kincaid, Todd R., G.J. Davies, T.J. Hazlett, D. Loper, R. DeHan, and C McKinlay. 2004. “Groundbreaking Characterization of the Karstified Floridan Aquifer in the Woodville Karst Plain of North Florida.” In Geological Society of America Abstracts with Programs, 36:31. Denver, CO.](https://gsa.confex.com/gsa/2004AM/finalprogram/abstract_80391.htm)  
 
+>[Hazlett, Timoth J. 2004. “Realistic Numerical Modeling of Ground-Water Flow Based on Quantitative Site Characterization in the Woodville Karst Plain of North Florida.” In Geological Society of America Abstracts with Programs, 36:31. Denver, CO.](https://gsa.confex.com/gsa/2004AM/finalprogram/abstract_80775.htm)  
+  
+>Kincaid, Todd R., T.J. Hazlett, and G.J Davies. 2005. “Quantitative Groundwater Tracing and Effective Numerical Modeling in Karst: An Example from the Woodville Karst Plain of North Florida.” In Sinkholes and the Engineering and Environmental Impacts of Karst, edited by B.F. Beck, 114–21. Reston, VA: American Society of Civil Engineers.  
+  
 >[Loper, D.E., C.L. Werner, E. Chicken, G. Davies, and T. Kincaid. 2005. “Coastal Carbonate Aquifer Sensitivity to Tides.” Eos, Transactions, American Geophysical Union 86 (39): 353–57.](http://onlinelibrary.wiley.com/doi/10.1029/2005EO390001/abstract)
 
 >[Chicken, Eric, and David E. Loper. 2007. “Estimating Tidal Effects in Spring Discharge: A Multiscale Method Using Correlated Phenomenon.” Water Resources Research, no. 43. http://onlinelibrary.wiley.com/doi/10.1029/2006WR005117/full.](http://stat.fsu.edu/techreports/M973.pdf)  
